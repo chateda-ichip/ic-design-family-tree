@@ -49,8 +49,10 @@ function render({ fitView = false } = {}) {
         else if (placement) {
             d = GenealogyRouting.path(routing.routes.get(GenealogyRouting.edgeKey(e)));
         }
-        else
-            d = `M${a.x + 200} ${a.y} C${a.x + 225} ${a.y},${b.x - 25} ${b.y},${b.x} ${b.y}`;
+        else {
+            const mid = (a.y + b.y) / 2;
+            d = `M${a.x + 100} ${a.y + 16} C${a.x + 100} ${mid},${b.x + 100} ${mid},${b.x + 100} ${b.y - 16}`;
+        }
         edgeLayer.append(svg('path', { d, fill: 'none', stroke: color(e.advisor), 'stroke-opacity': highlight ? .85 : .47, 'stroke-width': s ? 2.1 : 1.15, 'stroke-dasharray': e.type === 'doctoral_alumnus' ? '5 3' : 'none', 'data-relation':e.type, 'data-edge':e.id, ...(placement ? { 'marker-end': 'url(#advisor-arrow)' } : {}) }));
     }
     for (const [id, v] of pos) {

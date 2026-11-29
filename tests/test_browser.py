@@ -8,6 +8,24 @@ shots=os.getenv('SCREENSHOT_DIR'); shots=Path(shots) if shots else None
 if shots:shots.mkdir(parents=True,exist_ok=True)
 def snap(page,name):
     if shots:page.screenshot(path=str(shots/f'ic-design-family-tree-rc1-{name}.png'))
+def check_tree(page):
+    assert page.evaluate('''() => {
+        const cards = new Map([...document.querySelectorAll('.node')].map(node =>
+            [node.dataset.person, node.transform.baseVal.getItem(0).matrix]));
+        const {kids} = primaryForest(new Set(cards.keys()));
+        for (const [advisor, students] of kids) {
+            if (students.some(student => cards.get(student).f <= cards.get(advisor).f + 32))
+                return false;
+        }
+        const edges = new Map(activeEdges().map(edge => [edge.id, edge]));
+        return [...document.querySelectorAll('.edge-layer path')].every(path => {
+            const edge = edges.get(path.dataset.edge);
+            const a = cards.get(edge.advisor), b = cards.get(edge.student);
+            const start = path.getPointAtLength(0), end = path.getPointAtLength(path.getTotalLength());
+            return Math.abs(start.x - a.e - 100) < .1 && Math.abs(start.y - a.f - 16) < .1 &&
+                Math.abs(end.x - b.e - 100) < .1 && Math.abs(end.y - b.f + 16) < .1;
+        });
+    }'''), 'Tree must place descendants below their primary advisor and connect card bottom to top'
 with sync_playwright() as p:
     args={'headless':True};exe=os.getenv('CHROMIUM_PATH')
     if exe:args['executable_path']=exe
@@ -24,9 +42,11 @@ with sync_playwright() as p:
     page.locator('#batchCSV').fill('invalid');page.locator('#validateBatch').click();assert page.locator('#saveProposal').is_disabled()
     page.locator('[data-tab=explore]').click();page.locator('#branches .all').click()
     for mode in ['radial','tree','placement']:
-        page.locator(f'[data-layout={mode}]').click();assert page.locator('.node').count()==N
+        page.locator(f'[data-layout={mode}]').click();assert page.locator('.node').count()==N;assert page.locator('[data-edge]').count()==E
+        if mode=='tree':check_tree(page)
     t=page.locator('#world').get_attribute('transform');page.locator('#plus').click();assert t!=page.locator('#world').get_attribute('transform');page.locator('#fit').click()
     page.locator('#search').fill('曹越峰');page.locator('#results button').click();page.locator('#focus').click();assert all(n in page.locator('#detail').inner_text() for n in ['Yuefeng Cao','Yan Zhu','Chi Hang Chan','Minglei Zhang']);assert page.locator('#placementStats').inner_text()=='0 overlaps · 0 obstructed links';snap(page,'coadvisors')
+    page.locator('[data-layout=tree]').click();check_tree(page);snap(page,'tree-focus');page.locator('[data-layout=placement]').click()
     with page.expect_download() as dl:page.locator('#export').click()
     assert 'Yuefeng Cao' in dl.value.path().read_text();assert 'advisor-arrow' in dl.value.path().read_text()
     page.locator('[data-tab=catalog]').click();page.locator('#catalogRegion').select_option('Europe');assert page.locator('.catalog-card').filter(has_text='Michiel Steyaert').count()==1
@@ -38,6 +58,7 @@ with sync_playwright() as p:
     assert page.locator('[data-relation=doctoral_alumnus]').count()==0 and page.locator('[data-relation=phd_advisor]').count()==strict_count
     for mode in ['radial','tree','placement']:
         page.locator(f'[data-layout={mode}]').click();assert page.locator('[data-relation=phd_advisor]').count()==strict_count
+        if mode=='tree':check_tree(page)
     page.locator('#groupToggle').click();assert page.locator('.group-node').count()>1;assert page.locator('[data-group-link]').count()>0;assert page.evaluate('groupGraph.links.every(l=>l.roster===0)')
     page.locator('#search').fill('Teerachot Siriburanon');page.locator('#results button').click();assert all(n in page.locator('#detail').inner_text() for n in ['Kenichi Okada','Akira Matsuzawa','Co-director','Evidence check recorded']);assert page.locator('[data-relation=doctoral_alumnus]').count()==0;assert page.locator('[data-relation=phd_advisor]').count()==2;snap(page,'japan')
     href=page.locator('.share-link a').get_attribute('href');assert 'scholar=' in href and 'evidence=strict' in href

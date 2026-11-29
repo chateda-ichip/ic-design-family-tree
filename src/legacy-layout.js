@@ -27,18 +27,18 @@ function legacyLayouts(ids) {
         }
         return { pos, outer };
     }
-    let row = 0;
-    function place(id, level) { const children = f.kids.get(id); let y; if (children.length) {
+    let column = 0;
+    function place(id, level) { const children = f.kids.get(id); let x; if (children.length) {
         children.forEach(k => place(k, level + 1));
-        y = (pos.get(children[0]).y + pos.get(children.at(-1)).y) / 2;
+        x = (pos.get(children[0]).x + pos.get(children.at(-1)).x) / 2;
     }
     else {
-        y = row * 45 + 30;
-        row++;
-    } pos.set(id, { x: level * 245 + 25, y, root: level === 0, leaf: !children.length }); }
+        x = column * 245 + 25;
+        column++;
+    } pos.set(id, { x, y: level * 112 + 40, root: level === 0, leaf: !children.length }); }
     for (const r of f.roots) {
         place(r, 0);
-        row += 1;
+        column += 1;
     }
     return { pos, outer: 0 };
 }
