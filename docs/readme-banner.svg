@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">IC Design Family Tree — ChatEDA</title>
+  <desc id="description">A dark, circuit-inspired project banner. Trace ideas. Connect generations. An open academic genealogy of integrated-circuit design.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080F1C"/>
+      <stop offset="1" stop-color="#102C3C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1020 195) scale(320 260)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="886" y1="103" x2="1106" y2="303" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#CBE9F4" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="400" rx="20" fill="url(#background)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#glow)"/>
+  <path d="M32 1H1248" stroke="#5EEAD4" stroke-opacity="0.35"/>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="56" y="46" width="7" height="7" rx="2" fill="#5EEAD4"/>
+    <text x="76" y="56" fill="#A9C4D2" font-size="13" font-weight="600" letter-spacing="3">CHATEDA / OPEN RESEARCH</text>
+    <text x="52" y="145" fill="#F0F7FC" font-size="64" font-weight="800" letter-spacing="-2">IC DESIGN</text>
+    <text x="52" y="215" fill="#5EEAD4" font-size="64" font-weight="800" letter-spacing="-2">FAMILY TREE</text>
+    <text x="56" y="265" fill="#C3D8E4" font-size="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" letter-spacing="3">全球集成电路设计学术族谱</text>
+    <path d="M56 301H504" stroke="#7198AD" stroke-opacity="0.25"/>
+    <text x="56" y="333" fill="#95B4C7" font-size="15" letter-spacing="1.6">TRACE IDEAS. CONNECT GENERATIONS.</text>
+    <text x="56" y="365" fill="#668A9F" font-size="12" letter-spacing="1">EVIDENCE-LINKED / BILINGUAL / COMMUNITY-CURATED</text>
+  </g>
+
+  <g stroke="#4F9FB5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.45">
+    <path d="M900 130H840L800 90H748"/>
+    <path d="M900 162H816L780 126H720"/>
+    <path d="M900 194H770L738 226H680"/>
+    <path d="M900 226H838L790 274H728"/>
+    <path d="M900 258H868L808 318H752"/>
+    <path d="M1084 130H1136L1166 100H1224"/>
+    <path d="M1084 162H1160L1192 194H1250"/>
+    <path d="M1084 194H1128L1160 226H1220"/>
+    <path d="M1084 226H1112L1156 270H1240"/>
+    <path d="M1084 258H1104L1164 318H1210"/>
+    <path d="M960 102V74L938 52V26"/>
+    <path d="M1024 102V58L1052 30"/>
+    <path d="M960 286V328L932 356V378"/>
+    <path d="M1024 286V320L1068 364H1130"/>
+  </g>
+  <g fill="#5EEAD4" opacity="0.7">
+    <circle cx="748" cy="90" r="3"/>
+    <circle cx="720" cy="126" r="3"/>
+    <circle cx="680" cy="226" r="3"/>
+    <circle cx="728" cy="274" r="3"/>
+    <circle cx="752" cy="318" r="3"/>
+    <circle cx="1224" cy="100" r="3"/>
+    <circle cx="1220" cy="226" r="3"/>
+    <circle cx="1210" cy="318" r="3"/>
+    <circle cx="1130" cy="364" r="3"/>
+  </g>
+  <rect x="884" y="86" width="216" height="216" rx="30" stroke="#5EEAD4" stroke-opacity="0.12"/>
+  <rect x="900" y="102" width="184" height="184" rx="22" fill="#0B1C2B" stroke="url(#accent)" stroke-width="1.5"/>
+  <rect x="916" y="118" width="152" height="152" rx="13" stroke="#5EEAD4" stroke-opacity="0.18"/>
+  <path d="M932 134H950M932 134V152M1052 134H1034M1052 134V152M932 254H950M932 254V236M1052 254H1034M1052 254V236" stroke="#5EEAD4" stroke-opacity="0.6" stroke-width="2"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="992" y="209" fill="#E8F7FF" font-size="64" font-weight="700" letter-spacing="-2">IC</text>
+    <text x="992" y="242" fill="#67D9D3" font-size="11" font-weight="600" letter-spacing="5">DESIGN</text>
+    <text x="992" y="342" fill="#6F9EB4" font-size="11" letter-spacing="3">IDEAS OUTLIVE GENERATIONS</text>
+  </g>
+</svg>

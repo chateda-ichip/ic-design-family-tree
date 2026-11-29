@@ -53,6 +53,9 @@ def allowed_path(path):
     if root == '.github':
         return (path == '.github/pull_request_template.md' or
                 len(parts) == 3 and parts[1] in {'ISSUE_TEMPLATE','workflows'} and p.suffix in {'.yml','.yaml'})
+    # Reviewed, text-only README artwork; do not admit arbitrary image assets.
+    if path == 'docs/readme-banner.svg':
+        return True
     if root in {'src','scripts','tests','docs'}:
         return (len(parts) == 2 and p.suffix in {
             'src':{'.js','.css','.html'},'scripts':{'.py','.js'},

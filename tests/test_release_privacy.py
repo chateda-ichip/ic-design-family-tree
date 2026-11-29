@@ -3,6 +3,7 @@ import sys
 import tempfile
 import subprocess
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.audit_release import allowed_path, inspect, entries
@@ -11,6 +12,22 @@ class ReleasePrivacyTests(unittest.TestCase):
     def test_source_path(self):
         self.assertTrue(allowed_path('data/scholars.json'))
         self.assertTrue(allowed_path('.github/workflows/ci.yml'))
+    def test_readme_artwork(self):
+        self.assertTrue(allowed_path('docs/readme-banner.svg'))
+        for path in ['docs/other.svg','docs/assets/readme-banner.svg','src/readme-banner.svg']:
+            self.assertFalse(allowed_path(path), path)
+        path = Path(__file__).resolve().parents[1] / 'docs/readme-banner.svg'
+        self.assertFalse(inspect('docs/readme-banner.svg', path.read_bytes()))
+        static_tags = {'svg','title','desc','defs','linearGradient','radialGradient',
+                       'stop','pattern','rect','path','g','text','circle'}
+        for element in ET.fromstring(path.read_bytes()).iter():
+            self.assertIn(element.tag.rsplit('}', 1)[-1], static_tags)
+            for key, value in element.attrib.items():
+                key = key.rsplit('}', 1)[-1].lower()
+                self.assertFalse(key.startswith('on') or key in {'href','src','style'})
+                self.assertNotIn('://', value)
+                if 'url(' in value:
+                    self.assertRegex(value, r'^url\(#[A-Za-z][\w-]*\)$')
     def test_excluded_files(self):
         for path in ['.env','dist/index.html','private/notes.md','data/dump.json','src/.cache.js','docs/screenshot.png','research/old-log.json','README.md.bak','tests/__pycache__/test.pyc','../README.md']:
             self.assertFalse(allowed_path(path), path)

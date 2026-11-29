@@ -7,6 +7,7 @@ This repository is intended for public distribution. The application uses only b
 - Commit only reviewed source, canonical public academic records, layout anchors, tests with synthetic fixtures, documentation, and the explicitly permitted repository configuration. All tracked material is public, including pending-review records, test files, and commit history.
 - No portraits, private contacts, credentials, private research material, unrelated projects, local account or machine information, personal screenshots, chat exports, or internal work logs. Do not store these in issues, pull requests, GitHub Actions artifacts, or release assets either.
 - The generated `dist/` folder, caches, screenshots, packages and local review proposals are excluded. Preserve `data/layout-anchor.json`: it is a required stable-layout input, not a disposable cache. Historic audit records already represented in canonical metadata need not be duplicated.
+- `docs/readme-banner.svg` is the sole permitted image asset: original, text-only decorative README artwork, not a portrait, screenshot or research record. Its privacy regression test limits it to static SVG elements, disallows event handlers and external references, and permits only local paint references. This exception does not admit other image assets.
 - Do not publish the containing workspace or a directory containing other projects. Use the reviewed source-only export and inspect the staged diff before the initial commit.
 
 ## Local gate and CI
