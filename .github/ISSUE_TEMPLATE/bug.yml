@@ -1,0 +1,21 @@
+name: Bug / 功能问题
+description: Report a layout, interface, or build issue.
+title: "Bug: "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce and expected behavior / 复现步骤与预期
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser or runtime, OS, version
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional details or minimal fixture
+      description: Use synthetic fixtures. Do not include secrets, personal paths, private screenshots or unrelated project files.

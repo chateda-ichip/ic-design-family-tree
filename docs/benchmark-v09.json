@@ -1,0 +1,54 @@
+{
+  "corpus": {
+    "nodes": 1036,
+    "edges": 1008,
+    "overlaps": 0,
+    "area": 21829112,
+    "width": 5086,
+    "height": 4292,
+    "wirelength": 483134,
+    "weightedWirelength": 416544,
+    "backwardEdges": 658
+  },
+  "baseline": {
+    "overlapLength": 1581118,
+    "crossings": 3088,
+    "routedLength": 475193,
+    "bends": 2927,
+    "obstructed": 0,
+    "ms": 144
+  },
+  "optimized": {
+    "overlapLength": 1123071,
+    "crossings": 2620,
+    "routedLength": 517638,
+    "bends": 3221,
+    "obstructed": 0,
+    "ms": 5166,
+    "acceptedReroutes": 484
+  },
+  "clusters": {
+    "groups": 79,
+    "aggregatedLinks": 43,
+    "internalRelationships": 957,
+    "externalRelationships": 51,
+    "members": 1036
+  },
+  "incrementalFixture": {
+    "added": 100,
+    "original": 1036,
+    "retained": 1036,
+    "moved": 0,
+    "fullReflowMoved": 1031,
+    "overlaps": 0,
+    "area": 25073864,
+    "baseArea": 21829112,
+    "ms": 19
+  },
+  "runtime": {
+    "node": "v22.16.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "method": "Same fixed positions and same card dimensions. Baseline V0.8 route, optimized V0.9 route; median 3 runs. Geometric segment-pair collinear overlap length (px), proper interior crossings (not shared endpoints), and routed Euclidean length (px). Overlap and crossings count multiplicity. No claim of separate tracks everywhere. Synthetic fixture adds 100 leaf students across 10 hubs, no synthetic records in release. Incremental test measures placement only; not routing quality after insertion."
+}

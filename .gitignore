@@ -1,0 +1,46 @@
+# Generated website and tests
+/dist/
+/test-results/
+/playwright-report/
+/screenshots/
+/coverage/
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pdf
+# Local tooling / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Private work, account configuration, credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+.npmrc
+.netrc
+.ssh/
+.aws/
+/private/
+/review-staging/
+/proposals-local/
+AGENTS.local.md

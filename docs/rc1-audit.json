@@ -1,0 +1,34 @@
+{
+  "release": "1.0.0-rc1",
+  "releaseDate": "2026-11-29",
+  "profiles": 1042,
+  "relationships": 1017,
+  "relationshipTypes": {
+    "phd_advisor": 608,
+    "doctoral_alumnus": 409
+  },
+  "sources": 152,
+  "pendingCandidates": 74,
+  "undatedRelationships": 300,
+  "relationshipsWithSecondarySource": 42,
+  "fieldEvidence": 193,
+  "degreeInstitutionPresent": 984,
+  "degreeYearPresent": 966,
+  "profileDirectSourcesPresent": 718,
+  "note": "Structural metrics, not independent verification or a census. RC1 new Japanese records were checked against official thesis text extraction; PDF screenshot retrieval failed. Historical evidence retained.",
+  "standaloneHtmlSha256": "93ad3992c393b23a802f6d93d6687b213f3b5f0f5141affda969728d265b4f31",
+  "localTests": {
+    "python": 24,
+    "javascript": 15,
+    "chromium": "passed",
+    "deterministicHtmlBuild": true,
+    "backgroundHttpRequestsDuringBrowserTest": 0
+  },
+  "releaseHygiene": {
+    "sourceOnly": true,
+    "duplicateHistoricalFilesRemoved": 4,
+    "generatedHtmlExcluded": true,
+    "privacyTests": 8,
+    "note": "Heuristic credential/contact/path checks, file allowlist and manual review; not an independent security certification."
+  }
+}

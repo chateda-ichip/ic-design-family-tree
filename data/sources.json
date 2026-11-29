@@ -1,0 +1,914 @@
+{
+  "gray": {
+    "title": "UC Berkeley doctoral dissertation archive: Paul R. Gray",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/gray.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "meyer": {
+    "title": "UC Berkeley doctoral dissertation archive: Robert G. Meyer",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/meyer.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "wooley": {
+    "title": "Caltech EE Academic Genealogy: Bruce A. Wooley",
+    "url": "https://chic.caltech.edu/genealogy/bruce-a-wooley/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "chic": {
+    "title": "Caltech EE Academic Genealogy",
+    "url": "https://chic.caltech.edu/genealogy/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "boser": {
+    "title": "UC Berkeley dissertation index — Bernhard Boser",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/boser.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "hodges": {
+    "title": "UC Berkeley dissertation index — David A. Hodges",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/hodges.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "niknejad": {
+    "title": "UC Berkeley dissertation index — Ali M. Niknejad",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/niknejad.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "rabaey": {
+    "title": "UC Berkeley dissertation index — Jan M. Rabaey",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/rabaey.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "brodersen": {
+    "title": "UC Berkeley dissertation index — Robert W. Brodersen",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Faculty/brodersen.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "gray-root": {
+    "title": "Caltech academic genealogy — Paul R. Gray",
+    "url": "https://chic.caltech.edu/genealogy/paul-r-gray/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "hajimiri": {
+    "title": "Caltech CHIC academic genealogy",
+    "url": "https://chic.caltech.edu/group/chic/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "sun-genealogy": {
+    "title": "Caltech academic genealogy — Nan Sun",
+    "url": "https://chic.caltech.edu/genealogy/nan-sun/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "sun-cn": {
+    "title": "清华大学孙楠教授实验室 · 已毕业博士 / 联合培养博士",
+    "url": "https://sunlab.ee.tsinghua.edu.cn/zh/",
+    "kind": "doctoral_alumni_roster",
+    "accessed": "2026-11-26"
+  },
+  "sun-en": {
+    "title": "Sun Research Group — PhD Students Graduated",
+    "url": "https://sunlab.ee.tsinghua.edu.cn/en/",
+    "kind": "doctoral_alumni_roster",
+    "accessed": "2026-11-26"
+  },
+  "murmann": {
+    "title": "Stanford Murmann Mixed-Signal Group — PhD alumni",
+    "url": "https://murmann-group.stanford.edu/doku.php?id=people",
+    "kind": "doctoral_alumni_roster",
+    "accessed": "2026-11-26"
+  },
+  "horowitz": {
+    "title": "Stanford VLSI Group — doctoral alumni",
+    "url": "https://vlsi.stanford.edu/people/alumni-list",
+    "kind": "doctoral_alumni_roster",
+    "accessed": "2026-11-26"
+  },
+  "rooijers": {
+    "title": "TU Delft doctoral advisor record — Thije Rooijers",
+    "url": "https://research.tudelft.nl/en/publications/dynamic-offset-compensated-amplifiers-with-sub-pa-input-current-a/",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-26"
+  },
+  "jouyaeian": {
+    "title": "TU Delft doctoral advisor record — Amirhossein Jouyaeian",
+    "url": "https://research.tudelft.nl/en/publications/hybrid-contactless-current-sensors-in-standard-cmos/",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-26"
+  },
+  "kusuda": {
+    "title": "TU Delft doctoral advisor record — Yoshinori Kusuda",
+    "url": "https://diamweb.ei.tudelft.nl/People/bio.php?id=583",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-26"
+  },
+  "bolatkale": {
+    "title": "TU Delft doctoral advisor record — Muhammed Bolatkale",
+    "url": "https://www.ei.tudelft.nl/People/bio.php?id=501",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-26"
+  },
+  "mit-eecsg": {
+    "title": "MIT Energy-Efficient Circuits and Systems Group — PhD alumni",
+    "url": "https://eecsg.mit.edu/alumni/",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "adib-coadvisor": {
+    "title": "MIT Fadel Adib — PhD alumni / co-advising",
+    "url": "https://www.mit.edu/~fadel/",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "columbia-tsividis": {
+    "title": "Columbia — Yannis Tsividis Ph.D. Alumni and Their Dissertations",
+    "url": "https://www.tsividis.ee.columbia.edu/ph-d-alumni-1",
+    "kind": "doctoral_dissertation_roster",
+    "accessed": "2026-11-26"
+  },
+  "columbia-krishna": {
+    "title": "Columbia EE — Tsividis alumni reunion and former doctoral student Krishnapura",
+    "url": "https://www.ee.columbia.edu/news/tens-alums-attend-armstrong-memorial-lecture-prof-yannis-tsividis",
+    "kind": "university_news",
+    "accessed": "2026-11-26"
+  },
+  "iit-nagendra": {
+    "title": "IIT Madras — Nagendra Krishnapura PhD alumni",
+    "url": "https://ee.iitm.ac.in/~nagendra/students.html",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "purdue-roy": {
+    "title": "Purdue NRL — PhD alumni and individual biographies",
+    "url": "https://engineering.purdue.edu/NRL/Group/Alumni",
+    "kind": "doctoral_biographies",
+    "accessed": "2026-11-26"
+  },
+  "umn-chris-kim": {
+    "title": "University of Minnesota — Chris Kim VLSI Research Group graduated students",
+    "url": "https://chriskim.umn.edu/graduated-students",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "ku-steyaert": {
+    "title": "KU Leuven MICAS — Michiel Steyaert graduated PhDs / dissertation list",
+    "url": "https://micas.esat.kuleuven.be/publications?member=00014436&type=dissertation",
+    "kind": "doctoral_dissertation_roster",
+    "accessed": "2026-11-26"
+  },
+  "delft-makinwa-roster": {
+    "title": "TU Delft Electronic Instrumentation — Kofi Makinwa PhD alumni",
+    "url": "https://microelectronics.tudelft.nl/People/bio.php?id=6",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "delft-pan": {
+    "title": "TU Delft — Sining Pan thesis, promotor Kofi Makinwa",
+    "url": "https://www.microelectronics.tudelft.nl/People/bio.php?id=483",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-26"
+  },
+  "delft-yue": {
+    "title": "TU Delft — Xinling Yue thesis, promotors Kofi Makinwa and Sijun Du",
+    "url": "https://www.microelectronics.tudelft.nl/People/bio.php?id=740",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-26"
+  },
+  "kaist-ryu": {
+    "title": "KAIST MSICL — Seung-Tak Ryu alumni, doctoral degrees only",
+    "url": "https://msicl.kaist.ac.kr/members/alumni",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "science-tokyo-okada": {
+    "title": "Science Tokyo Okada Laboratory — OB/OG doctoral alumni archive",
+    "url": "https://www.ssc.p.isct.ac.jp/people/ob/",
+    "kind": "multi_pi_roster",
+    "accessed": "2026-11-26"
+  },
+  "okada-bio": {
+    "title": "Science Tokyo — Kenichi Okada biography",
+    "url": "https://www.ssc.p.isct.ac.jp/en/okada/",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-bermak-zhang": {
+    "title": "Tsinghua EE — laboratory head Zhang Mulin doctoral biography",
+    "url": "https://www.ee.tsinghua.edu.cn/info/1051/1296.htm",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "buaa-wu": {
+    "title": "Beihang — Lianbo Wu official profile, doctoral advisor Qiuting Huang",
+    "url": "https://www.sme.buaa.edu.cn/info/1136/4188.htm",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "uestc-cao": {
+    "title": "UESTC — Yuefeng Cao profile, PhD advisors and co-advisors",
+    "url": "https://faculty.uestc.edu.cn/caoyuefeng/zh_CN/index/591598/list/index.htm",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "pku-gao": {
+    "title": "PKU — Jihang Gao doctoral student profile",
+    "url": "https://ic.pku.edu.cn/xsgz/xwgg/3df0f6217d1646b6b79790c26379d888.htm",
+    "kind": "official_student_profile",
+    "accessed": "2026-11-26"
+  },
+  "tongji-zhang": {
+    "title": "Tongji — Yongling Zhang doctoral award",
+    "url": "https://news.tongji.edu.cn/info/1003/93751.htm",
+    "kind": "official_student_profile",
+    "accessed": "2026-11-26"
+  },
+  "ustc-hu": {
+    "title": "USTC — Yizhe Hu official biography, mentorship by R. Bogdan Staszewski",
+    "url": "https://faculty.ustc.edu.cn/huyz",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-circuits": {
+    "title": "Tsinghua EE — circuits and systems lab research groups",
+    "url": "https://www.ee.tsinghua.edu.cn/info/1051/1296.htm",
+    "kind": "faculty_directory",
+    "accessed": "2026-11-26"
+  },
+  "profile-lin-cheng": {
+    "title": "University of Science and Technology of China — Lin Cheng profile",
+    "url": "https://faculty.ustc.edu.cn/Cheng/zh_CN/index/1036033/list/index.htm",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "profile-dongfang-pan": {
+    "title": "University of Science and Technology of China — Dongfang Pan profile",
+    "url": "https://iclab.ustc.edu.cn/2026/0421/c41625a727693/page.htm",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "profile-jiawei-xu": {
+    "title": "Fudan University — Jiawei Xu profile",
+    "url": "https://icmne.fudan.edu.cn/2d/4c/c48925a732492/page.htm",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "profile-wei-deng": {
+    "title": "Tsinghua University — Wei Deng profile",
+    "url": "https://www.ime.tsinghua.edu.cn/info/1019/1569.htm",
+    "kind": "faculty_biography",
+    "accessed": "2026-11-26"
+  },
+  "hkust-icdc": {
+    "title": "HKUST ICDC — PhD graduates and named supervisors",
+    "url": "https://icdc.hkust.edu.hk/alumni",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "hkust-ipel": {
+    "title": "HKUST IPEL — doctoral graduates by (co-)supervisor",
+    "url": "https://ipel.home.ece.ust.hk/people/alumni.html",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "ustc-cheng-degree": {
+    "title": "USTC — Lin Cheng education and employment chronology",
+    "url": "https://iatyz.ustc.edu.cn/teacher/profile/name/%E7%A8%8B%E6%9E%97",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-1994": {
+    "title": "UC Berkeley EECS 1994 dissertation advisor index",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Years/1994.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "ucla-academic-alumni": {
+    "title": "UCLA ECE — alumni in academia and advisor entries",
+    "url": "https://www.ee.ucla.edu/alumni-in-acedemia/",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "hkust-ki-bio": {
+    "title": "HKUST — Wing Hung Ki faculty biography",
+    "url": "https://seng.hkust.edu.hk/about/people/faculty/wing-hung-ki",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "brown-larson-advisor": {
+    "title": "Brown Larson Lab — professor biography and doctoral advisor",
+    "url": "https://sites.google.com/brown.edu/larson-lab/people/professor-larson",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "ucsd-larson-degree": {
+    "title": "UC San Diego — Lawrence E. Larson faculty biography",
+    "url": "https://jacobsschool.ucsd.edu/people/profile/larry-larson",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "osu-temes-degree": {
+    "title": "Oregon State University — Gabor Temes faculty biography",
+    "url": "https://engineering.oregonstate.edu/about/people/gabor-temes",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "usc-academic-alumni": {
+    "title": "USC ECE — doctoral alumni and advisor index",
+    "url": "https://minghsiehece.usc.edu/alumni-profile-electrical-engineering/",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "ntu-ecl": {
+    "title": "NTU Electronic Circuits Laboratory — doctoral alumni",
+    "url": "https://cc.ee.ntu.edu.tw/~ecl/Members/Members.htm",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "kaist-ssl": {
+    "title": "KAIST Semiconductor System Lab — PhD alumni profiles",
+    "url": "https://ssl.kaist.ac.kr/bbs/board.php?bo_table=Alumni&sca=Ph.D.",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "lei-team": {
+    "title": "Ka-Meng Lei — group doctoral alumni",
+    "url": "https://www.kmlei.site/team.html",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "um-yang-supervision": {
+    "title": "University of Macau — Yang Jiang thesis supervision",
+    "url": "https://ime.um.edu.mo/zh-hans/people-zh-hans/yang-jiang-3/",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "um-lab-alumni": {
+    "title": "University of Macau AMSV — institutional doctoral alumni (page 2)",
+    "url": "https://ime.um.edu.mo/category/people/alumni/page/2/",
+    "kind": "multi_pi_roster",
+    "accessed": "2026-11-26"
+  },
+  "mit-emer-students": {
+    "title": "MIT — Joel Emer student and co-advisor list",
+    "url": "https://people.csail.mit.edu/emer/students/",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "mit-sze-roster": {
+    "title": "MIT EEMS — graduate alumni degree biographies",
+    "url": "https://eems.mit.edu/people/",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "delft-huijsing": {
+    "title": "TU Delft — Johan Huijsing PhD alumni",
+    "url": "https://microelectronics.tudelft.nl/People/bio.php?id=412",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "pku-li": {
+    "title": "PKU — Heyi Li doctoral student profile",
+    "url": "https://ic.pku.edu.cn/xwdt/f034f00d0cf44c8d98131ce11e444577.htm",
+    "kind": "official_student_profile",
+    "accessed": "2026-11-26"
+  },
+  "ustc-jin": {
+    "title": "USTC — Ji Jin doctoral award",
+    "url": "https://sme.ustc.edu.cn/2025/0305/c31026a675629/page.htm",
+    "kind": "official_student_profile",
+    "accessed": "2026-11-26"
+  },
+  "epfl-christian.enz": {
+    "title": "EPFL — Christian Enz doctoral supervision",
+    "url": "https://people.epfl.ch/christian.enz?lang=en",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "epfl-maher.kayal": {
+    "title": "EPFL — Maher Kayal doctoral supervision",
+    "url": "https://people.epfl.ch/maher.kayal?lang=en",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "epfl-alexandre.schmid": {
+    "title": "EPFL — Alexandre Schmid doctoral supervision",
+    "url": "https://people.epfl.ch/alexandre.schmid?lang=en",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "epfl-mahsa.shoaran": {
+    "title": "EPFL — Mahsa Shoaran doctoral supervision",
+    "url": "https://people.epfl.ch/mahsa.shoaran?lang=en",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "epfl-edoardo.charbon": {
+    "title": "EPFL — Edoardo Charbon doctoral supervision",
+    "url": "https://people.epfl.ch/edoardo.charbon?lang=en",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-1995": {
+    "title": "UC Berkeley — PhD dissertations (1995)",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Years/1995.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "delft-staszewski": {
+    "title": "TU Delft — Bogdan Staszewski doctoral alumni",
+    "url": "https://electronics.tudelft.nl/People/bio.php?id=13",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "ucd-staszewski-alumni": {
+    "title": "Staszewski research group — completed PhD alumni",
+    "url": "https://www.bogdanst.com/alumni/",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-zhihua-wang": {
+    "title": "Tsinghua ICAS — Zhihua Wang faculty biography",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebPeople/Detail/100",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-baoyong-chi": {
+    "title": "Tsinghua ICAS — Baoyong Chi faculty biography",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebPeople/Detail/105",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-38": {
+    "title": "Tsinghua ICAS — doctoral record: 喻学艺",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/38?unit=1001",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-24": {
+    "title": "Tsinghua ICAS — doctoral record: 高同强",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/24?unit=1001",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-214": {
+    "title": "Tsinghua ICAS — doctoral record: 况立雪",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/214?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-213": {
+    "title": "Tsinghua ICAS — doctoral record: 贾海昆",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/213?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-270": {
+    "title": "Tsinghua ICAS — doctoral record: 俞小宝",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/270?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-320": {
+    "title": "Tsinghua ICAS — doctoral record: 孟祥雨",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/320?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-607": {
+    "title": "Tsinghua ICAS — doctoral record: 法思",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/607?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-593": {
+    "title": "Tsinghua ICAS — doctoral record: 关平达",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/593?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-476": {
+    "title": "Tsinghua ICAS — doctoral record: 宋政",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/476?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-633": {
+    "title": "Tsinghua ICAS — doctoral record: 孙雅倩",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/633?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-618": {
+    "title": "Tsinghua ICAS — doctoral record: 黄向荣",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/618?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-619": {
+    "title": "Tsinghua ICAS — doctoral record: 吴奇修",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/619?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-515": {
+    "title": "Tsinghua ICAS — doctoral record: 马泰坤",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/515?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-271": {
+    "title": "Tsinghua ICAS — doctoral record: 殷韵",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/271?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-624": {
+    "title": "Tsinghua ICAS — doctoral record: 沈凌霄",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/624?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-477": {
+    "title": "Tsinghua ICAS — doctoral record: 王晓",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/477?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-645": {
+    "title": "Tsinghua ICAS — doctoral record: 杨沛霖",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/645?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-icas-516": {
+    "title": "Tsinghua ICAS — doctoral record: 倪萌",
+    "url": "https://icas.tsinghua-sz.edu.cn/WebStudents/PastStudent/516?unit=1002",
+    "kind": "individual_degree_record",
+    "accessed": "2026-11-26"
+  },
+  "kaist-ssl-all": {
+    "title": "KAIST SSL — alumni degree biographies",
+    "url": "https://ssl.kaist.ac.kr/bbs/board.php?bo_table=Alumni",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "kaist-kiseok-song": {
+    "title": "KAIST SSL — Kiseok Song doctoral biography",
+    "url": "https://ssl.kaist.ac.kr/2007/sub3_3_23.php",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "umich-alumni-academia": {
+    "title": "University of Michigan ECE — alumni in academia and named advisors",
+    "url": "https://ece.engin.umich.edu/alumni/alumni-in-academia/",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-1999": {
+    "title": "UC Berkeley — doctoral dissertations (1999)",
+    "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Years/1999.html",
+    "kind": "dissertation_index",
+    "accessed": "2026-11-26"
+  },
+  "chic-afshari": {
+    "title": "Caltech CHIC — Ehsan Afshari doctoral genealogy",
+    "url": "https://chic.caltech.edu/genealogy/ehsan-afshari/",
+    "kind": "university_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "umich-hanson": {
+    "title": "Michigan ECE — Scott Hanson alumni award",
+    "url": "https://ece.engin.umich.edu/alumni/awards/",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "umich-wics": {
+    "title": "Michigan WICS — degree alumni",
+    "url": "https://wics.engin.umich.edu/people/",
+    "kind": "doctoral_roster",
+    "accessed": "2026-11-26"
+  },
+  "chic-sengupta": {
+    "title": "Caltech CHIC — Kaushik Sengupta academic genealogy",
+    "url": "https://chic.caltech.edu/group/imrl/",
+    "kind": "university_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "princeton-grad-awards": {
+    "title": "Princeton ECE — graduate dissertation awards and advisors",
+    "url": "https://ece.princeton.edu/academics/graduate/graduate-awards",
+    "kind": "named_supervisor_roster",
+    "accessed": "2026-11-26"
+  },
+  "pku-ru-huang": {
+    "title": "Peking University — Ru Huang biography",
+    "url": "https://www.ai.pku.edu.cn/info/1137/1223.htm",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "utokyo-kuroda": {
+    "title": "University of Tokyo — Tadahiro Kuroda biography",
+    "url": "https://www.kuroda.t.u-tokyo.ac.jp/en/about/kuroda.html",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "bio-haikun-jia": {
+    "title": "Haikun Jia — official faculty biography",
+    "url": "https://www.ime.tsinghua.edu.cn/info/1014/1815.htm",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "bio-xiangyu-meng": {
+    "title": "Xiangyu Meng — official faculty biography",
+    "url": "https://seit.sysu.edu.cn/node/2002",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-rhee": {
+    "title": "Tsinghua — Woogeun Rhee official biography",
+    "url": "https://www.ime.tsinghua.edu.cn/info/1045/2240.htm",
+    "kind": "official_biography",
+    "accessed": "2026-11-26"
+  },
+  "chic-bush": {
+    "title": "Caltech CHIC — Bush laboratory genealogy",
+    "url": "https://chic.caltech.edu/group/bush-lab/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "chic-terman": {
+    "title": "Caltech CHIC — Frederick E. Terman and Joseph M. Pettit",
+    "url": "https://chic.caltech.edu/genealogy/frederick-e-terman/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "chic-pederson": {
+    "title": "Caltech CHIC — Donald O. Pederson (page heading spelling variant)",
+    "url": "https://chic.caltech.edu/genealogy/donald-o-peterson/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-hodges-obit": {
+    "title": "Berkeley Engineering — David Hodges memorial",
+    "url": "https://engineering.berkeley.edu/news/2022/11/david-hodges-former-dean-of-engineering-and-pioneer-in-integrated-circuit-design-dies-at-85/",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-hodges-profile": {
+    "title": "David Hodges — personal university page",
+    "url": "https://people.eecs.berkeley.edu/~hodges/",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "chic-tom-lee": {
+    "title": "Caltech CHIC — Thomas H. Lee genealogy",
+    "url": "https://chic.caltech.edu/group/smirc/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "chic-dutton": {
+    "title": "Caltech CHIC — Robert Dutton genealogy",
+    "url": "https://chic.caltech.edu/genealogy/robert-dutton/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-sansen-alumni": {
+    "title": "UC Berkeley — Willy Sansen distinguished alumni profile",
+    "url": "https://eecs.berkeley.edu/book/bears-2020-distinguished-alumni/",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "delft-makinwa-thesis": {
+    "title": "TU Delft — Flow sensing with thermal sigma-delta modulators, dissertation approval page",
+    "url": "https://pure.tudelft.nl/ws/portalfiles/portal/4187670/Makinwa_bw24_05B.pdf",
+    "kind": "individual_dissertation",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-gray-profile": {
+    "title": "UC Berkeley — Paul R. Gray",
+    "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/gray.html",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "chic-hamilton": {
+    "title": "Caltech CHIC — Doug Hamilton / Paul Gray",
+    "url": "https://chic.caltech.edu/genealogy/doug-hamilton/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-brodersen-profile": {
+    "title": "UC Berkeley — Robert W. Brodersen",
+    "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/brodersen.html",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-brodersen-memorial": {
+    "title": "UC Berkeley — Robert Brodersen memorial",
+    "url": "https://eecs.berkeley.edu/news/robert-brodersen-co-founder-of-the-berkeley-wireless-research-center-has-passed-away/",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "berkeley-rabaey-bio": {
+    "title": "UC Berkeley TerraSwarm — Jan Rabaey biography",
+    "url": "https://ptolemy.berkeley.edu/projects/terraswarm/people/directory/jan",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "hawaii-murmann": {
+    "title": "University of Hawaiʻi at Mānoa — Boris Murmann",
+    "url": "https://www.ece.hawaii.edu/faculty/profile?usr=121",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "stanford-murmann": {
+    "title": "Stanford Wu Tsai Institute — Boris Murmann historical biography",
+    "url": "https://neuroscience.stanford.edu/people/boris-murmann",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-sun-cv": {
+    "title": "Tsinghua University — Nan Sun faculty biography",
+    "url": "https://web.ee.tsinghua.edu.cn/sunnan/zh_CN/index.htm",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-sun-research": {
+    "title": "Sun Lab — Nan Sun research biography",
+    "url": "https://sunlab.ee.tsinghua.edu.cn/zh/author/%E5%AD%99%E6%A5%A0/",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "tsinghua-sun-fellow": {
+    "title": "Tsinghua EE — 2025 IEEE Fellow announcement",
+    "url": "https://www.ee.tsinghua.edu.cn/info/1076/4681.htm",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "stanford-horowitz-bio": {
+    "title": "Stanford — Mark Horowitz",
+    "url": "https://www.cs.stanford.edu/people/mark-horowitz",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "ieee-horowitz": {
+    "title": "IEEE Computer Society — Mark Horowitz",
+    "url": "https://www.computer.org/profiles/mark-horowitz",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "mit-chandra-awards": {
+    "title": "MIT EECS — Chandrakasan 2022 IEEE Mildred Dresselhaus Medal",
+    "url": "https://www.eecs.mit.edu/anantha-chandrakasan-named-recipient-of-2022-ieee-mildred-dresselhaus-award/",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "mit-sze-bio": {
+    "title": "MIT RLE — Vivienne Sze",
+    "url": "https://www.rle.mit.edu/people/vivienne-sze/",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "mit-sze-thesis": {
+    "title": "MIT DSpace — Vivienne Sze doctoral dissertation",
+    "url": "https://dspace.mit.edu/entities/publication/caa54872-c562-4c2c-ad55-d5b7eed031af",
+    "kind": "individual_dissertation",
+    "accessed": "2026-11-26"
+  },
+  "princeton-verma": {
+    "title": "Princeton ECE — Naveen Verma",
+    "url": "https://ece.princeton.edu/people/naveen-verma",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "mit-verma-thesis": {
+    "title": "MIT DSpace — Naveen Verma doctoral dissertation",
+    "url": "https://dspace.mit.edu/entities/publication/2c58bd59-166c-4e45-877e-b514c1d836e1",
+    "kind": "individual_dissertation",
+    "accessed": "2026-11-26"
+  },
+  "uva-calhoun": {
+    "title": "University of Virginia — Benton H. Calhoun",
+    "url": "https://engineering.virginia.edu/faculty/benton-h-calhoun",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "mit-calhoun-thesis": {
+    "title": "MIT DSpace — Benton Calhoun doctoral dissertation",
+    "url": "https://dspace.mit.edu/entities/publication/fc6f1af5-a1cb-4819-9abb-88ec51cd8045",
+    "kind": "individual_dissertation",
+    "accessed": "2026-11-26"
+  },
+  "chic-hajimiri-genealogy": {
+    "title": "Caltech CHIC — academic genealogy (Hajimiri lab)",
+    "url": "https://chic.caltech.edu/genealogy/",
+    "kind": "academic_genealogy",
+    "accessed": "2026-11-26"
+  },
+  "caltech-hajimiri-fellow": {
+    "title": "Caltech — Ali Hajimiri named IEEE Fellow",
+    "url": "https://www.eas.caltech.edu/news/ali-hajimiri-named-fellow-of-ieee",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "epfl-enz-career": {
+    "title": "Christian Enz — professional biography",
+    "url": "https://ekvmodel.com/about.html",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "pku-tang-profile": {
+    "title": "Peking University — Xiyuan Tang faculty biography",
+    "url": "https://www.ai.pku.edu.cn/info/1166/1934.htm",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "pku-shen-profile": {
+    "title": "Peking University — Linxiao Shen faculty biography",
+    "url": "https://ic.pku.edu.cn/szdw/zzjs/jcdlsjx1/slx/index.htm",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "pku-shen-honors": {
+    "title": "Peking University — Linxiao Shen research record",
+    "url": "https://ic.pku.edu.cn/szdw/zzjs/S1/slx/",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "gatech-li-profile": {
+    "title": "Georgia Tech ECE — Shaolan Li",
+    "url": "https://ece.gatech.edu/directory/shaolan-li",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "asu-sanyal-profile": {
+    "title": "Arizona State University — Arindam Sanyal",
+    "url": "https://search.asu.edu/profile/4000969",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "asu-sanyal-lab": {
+    "title": "Arizona State University — Analog/Mixed Signal VLSI group",
+    "url": "https://labs.engineering.asu.edu/mixedsignals/profile/arindam-sanyal",
+    "kind": "official_profile",
+    "accessed": "2026-11-26"
+  },
+  "scit-matsuzawa-2023": {
+    "title": "Science Tokyo laboratory news: Akira Matsuzawa biography",
+    "url": "https://www.ssc.pe.titech.ac.jp/news/2023-10-03-14-33-17/",
+    "kind": "official_biography",
+    "accessed": "2026-11-29"
+  },
+  "scit-okada-2026": {
+    "title": "Science Tokyo: Kenichi Okada biography and career",
+    "url": "https://www.ssc.p.isct.ac.jp/en/okada/",
+    "kind": "official_profile",
+    "accessed": "2026-11-29"
+  },
+  "ucd-siriburanon": {
+    "title": "University College Dublin: Teerachot Siriburanon profile",
+    "url": "https://people.ucd.ie/teerachot.siriburanon",
+    "kind": "official_profile",
+    "accessed": "2026-11-29"
+  },
+  "t2r2-ctt100736356": {
+    "title": "Tokyo Institute of Technology doctorate #10564: Aravind Tharayil Narayanan",
+    "url": "https://t2r2.star.titech.ac.jp/rrws/file/CTT100736356/ATD100000413/",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-29"
+  },
+  "t2r2-ctt100736705": {
+    "title": "Tokyo Institute of Technology doctorate #10565: Dongsheng Yang",
+    "url": "https://t2r2.star.titech.ac.jp/rrws/file/CTT100736705/ATD100000413/",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-29"
+  },
+  "t2r2-ctt100701491": {
+    "title": "Tokyo Institute of Technology doctorate #10248: Teerachot Siriburanon",
+    "url": "https://t2r2.star.titech.ac.jp/rrws/file/CTT100701491/ATD100000413/",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-29"
+  },
+  "t2r2-ctt100712342": {
+    "title": "Tokyo Institute of Technology doctorate #10357: Yu Hou",
+    "url": "https://t2r2.star.titech.ac.jp/rrws/file/CTT100712342/ATD100000413/",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-29"
+  },
+  "t2r2-ctt100844091": {
+    "title": "Tokyo Institute of Technology doctorate #12005: Zheng Sun",
+    "url": "https://t2r2.star.titech.ac.jp/rrws/file/CTT100844091/ATD100000413/",
+    "kind": "dissertation_record",
+    "accessed": "2026-11-29"
+  }
+}

@@ -1,0 +1,30 @@
+name: Academic data / 学术资料
+description: Add a scholar, document a relationship, or correct an existing record.
+title: "Data: "
+body:
+  - type: input
+    id: scholar
+    attributes:
+      label: Scholar and ID (if known) / 学者与ID
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change / 建议修改
+      description: Include advisor, institution, degree year, and whether the source explicitly names a doctoral advisor or only lists an alumnus.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public evidence URL and record locator / 公开证据及位置
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Submission checklist
+      options:
+        - label: I have provided public evidence and no portraits, personal contact details or private information.
+          required: true

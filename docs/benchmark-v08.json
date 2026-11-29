@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "nodes": 1036,
+    "edges": 1008,
+    "overlaps": 0,
+    "area": 99504720,
+    "width": 2160,
+    "height": 46067,
+    "wirelength": 1040618,
+    "weightedWirelength": 948558,
+    "backwardEdges": 6,
+    "layoutMs": 3
+  },
+  "placement": {
+    "nodes": 1036,
+    "edges": 1008,
+    "overlaps": 0,
+    "area": 21829112,
+    "width": 5086,
+    "height": 4292,
+    "wirelength": 483134,
+    "weightedWirelength": 416544,
+    "backwardEdges": 658,
+    "components": 37,
+    "layoutMs": 213,
+    "routingMs": 158,
+    "blockedStraight": 750,
+    "obstructedRoutes": 0,
+    "routedLength": 475193
+  },
+  "runtime": {
+    "node": "v22.16.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "method": "Median of 5 sequential runs. Same node/card dimensions. Wirelength is unweighted center-to-center Manhattan distance; not path length. Baseline tree curves are not obstacle-tested. Placement routing tested separately; no edge-to-edge spacing guarantee."
+}

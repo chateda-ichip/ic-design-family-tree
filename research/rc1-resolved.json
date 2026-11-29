@@ -1,0 +1,96 @@
+[
+  {
+    "candidate": {
+      "name": "Aravind Tharayil Narayanan",
+      "mentor": "Kenichi Okada",
+      "source": "science-tokyo-okada",
+      "status": "verify_individual_supervision",
+      "type": "multi_pi_lab_alumnus",
+      "year": 2017,
+      "group": "Science Tokyo / Tokyo Tech historical lab archive"
+    },
+    "personId": "p-87becab8281d88cef83e7646",
+    "source": "t2r2-ctt100736356",
+    "advisorIds": [
+      "p-b0bee5f953715bb2",
+      "p-9c1f7608fd50f6a16b2e3aca"
+    ],
+    "checkedOn": "2026-11-29",
+    "method": "Official repository text extraction; PDF page image unavailable. Main/sub supervisor and degree grant metadata explicitly recorded; independent secondary check still welcome."
+  },
+  {
+    "candidate": {
+      "name": "Dongsheng Yang",
+      "mentor": "Kenichi Okada",
+      "source": "science-tokyo-okada",
+      "status": "verify_individual_supervision",
+      "type": "multi_pi_lab_alumnus",
+      "year": 2017,
+      "group": "Science Tokyo / Tokyo Tech historical lab archive"
+    },
+    "personId": "p-c1d23f7f7949ea4ad89b0b1e",
+    "source": "t2r2-ctt100736705",
+    "advisorIds": [
+      "p-b0bee5f953715bb2",
+      "p-9c1f7608fd50f6a16b2e3aca"
+    ],
+    "checkedOn": "2026-11-29",
+    "method": "Official repository text extraction; PDF page image unavailable. Main/sub supervisor and degree grant metadata explicitly recorded; independent secondary check still welcome."
+  },
+  {
+    "candidate": {
+      "name": "Teerachot Siriburanon",
+      "mentor": "Kenichi Okada",
+      "source": "science-tokyo-okada",
+      "status": "verify_individual_supervision",
+      "type": "multi_pi_lab_alumnus",
+      "year": 2016,
+      "group": "Science Tokyo / Tokyo Tech historical lab archive"
+    },
+    "personId": "p-22d08b0b73e058884f4503bd",
+    "source": "t2r2-ctt100701491",
+    "advisorIds": [
+      "p-b0bee5f953715bb2",
+      "p-9c1f7608fd50f6a16b2e3aca"
+    ],
+    "checkedOn": "2026-11-29",
+    "method": "Official repository text extraction; PDF page image unavailable. Main/sub supervisor and degree grant metadata explicitly recorded; independent secondary check still welcome."
+  },
+  {
+    "candidate": {
+      "name": "Yu Hou",
+      "mentor": "Kenichi Okada",
+      "source": "science-tokyo-okada",
+      "status": "verify_individual_supervision",
+      "type": "multi_pi_lab_alumnus",
+      "year": 2016,
+      "group": "Science Tokyo / Tokyo Tech historical lab archive"
+    },
+    "personId": "p-9c291b8e0d23edbd4417a773",
+    "source": "t2r2-ctt100712342",
+    "advisorIds": [
+      "p-9c1f7608fd50f6a16b2e3aca",
+      "p-b0bee5f953715bb2"
+    ],
+    "checkedOn": "2026-11-29",
+    "method": "Official repository text extraction; PDF page image unavailable. Main/sub supervisor and degree grant metadata explicitly recorded; independent secondary check still welcome."
+  },
+  {
+    "candidate": {
+      "name": "Zheng Sun",
+      "mentor": "Kenichi Okada",
+      "source": "science-tokyo-okada",
+      "status": "verify_individual_supervision",
+      "type": "multi_pi_lab_alumnus",
+      "year": 2021,
+      "group": "Science Tokyo / Tokyo Tech historical lab archive"
+    },
+    "personId": "p-32ba25e17588e88b39b4439b",
+    "source": "t2r2-ctt100844091",
+    "advisorIds": [
+      "p-b0bee5f953715bb2"
+    ],
+    "checkedOn": "2026-11-29",
+    "method": "Official repository text extraction; PDF page image unavailable. Main/sub supervisor and degree grant metadata explicitly recorded; independent secondary check still welcome."
+  }
+]

@@ -1,0 +1,625 @@
+[
+  {
+    "name": "Yi Zhong",
+    "zh": "仲易",
+    "mentor": "Nan Sun",
+    "type": "joint_training",
+    "source": "sun-cn",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Jiaxin Liu",
+    "zh": "刘佳欣",
+    "mentor": "Nan Sun",
+    "type": "joint_training",
+    "source": "sun-cn",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Haoyu Zhuang",
+    "zh": "庄浩宇",
+    "mentor": "Nan Sun",
+    "type": "joint_training",
+    "source": "sun-cn",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Yanlong Zhang",
+    "zh": "张岩龙",
+    "mentor": "Nan Sun",
+    "type": "joint_training",
+    "source": "sun-cn",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Zhelu Li",
+    "zh": "李浙鲁",
+    "mentor": "Nan Sun",
+    "type": "joint_training",
+    "source": "sun-cn",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Denquan Li",
+    "zh": "李登全",
+    "mentor": "Nan Sun",
+    "type": "joint_training",
+    "source": "sun-cn",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Yi Shen",
+    "zh": "沈易",
+    "mentor": "Nan Sun",
+    "type": "joint_training",
+    "source": "sun-cn",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Xin Xin",
+    "zh": "辛昕",
+    "mentor": "Nan Sun",
+    "type": "joint_training",
+    "source": "sun-cn",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "徐振凯 / Chen-Kai Hsu",
+    "mentor": "Nan Sun",
+    "type": "identity_review",
+    "source": "sun-cn",
+    "additionalSources": [
+      "sun-en"
+    ],
+    "status": "resolve_bilingual_identity"
+  },
+  {
+    "name": "Vlad Kesler",
+    "mentor": "Boris Murmann",
+    "type": "collaborative_doctoral_alumnus",
+    "source": "murmann",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Yoonyoung Chun",
+    "mentor": "Boris Murmann",
+    "type": "collaborative_doctoral_alumnus",
+    "source": "murmann",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Drew Hall",
+    "mentor": "Boris Murmann",
+    "type": "collaborative_doctoral_alumnus",
+    "source": "murmann",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Manu Agarwal",
+    "mentor": "Boris Murmann",
+    "type": "collaborative_doctoral_alumnus",
+    "source": "murmann",
+    "status": "needs_formal_degree_advisor"
+  },
+  {
+    "name": "Minzhe Tang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2026,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Yudai Yamazaki",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2026,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Ashbir Aviat Fadila",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2025,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Chenxin Liu",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2025,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Waleed Madany",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2025,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Yi Zhang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2025,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Hongye Huang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2024,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Hans Herdian",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2024,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Dingxin Xu",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2024,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Michihiro Ide",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2024,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Chun Wang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2024,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Dongwon You",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2023,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Zheng Li",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2023,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Xi Fu",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2022,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Junjun Qiu",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2022,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Yuncheng Zhang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2022,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Ibrahim Imad Ibrahim Abdo",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2021,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Anugerah Firdauzi",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2020,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Haosheng Zhang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2019,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Bangan Liu",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2019,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Jian Pang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2019,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Yun Wang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2019,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Hanli Liu",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2018,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Dexian Tang",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2018,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Abdel Martinez Alonso",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2018,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Korkut Kaan Tokgoz",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2018,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Toru Kaneko",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2018,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Zhijie Chen",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2016,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Lilan Yu",
+    "mentor": "Kenichi Okada",
+    "source": "science-tokyo-okada",
+    "status": "verify_individual_supervision",
+    "type": "multi_pi_lab_alumnus",
+    "year": 2016,
+    "group": "Science Tokyo / Tokyo Tech historical lab archive"
+  },
+  {
+    "name": "Jihang Gao",
+    "mentor": "Linxiao Shen",
+    "source": "pku-gao",
+    "status": "doctoral_student_not_yet_verified_graduated",
+    "type": "current_doctoral_student",
+    "zh": "高继航"
+  },
+  {
+    "name": "Yongling Zhang",
+    "mentor": "Miao Meng",
+    "source": "tongji-zhang",
+    "status": "doctoral_student_not_yet_verified_graduated",
+    "type": "current_doctoral_student",
+    "zh": "张永领"
+  },
+  {
+    "name": "Yizhe Hu",
+    "mentor": "R. Bogdan Staszewski",
+    "source": "ustc-hu",
+    "status": "confirm_degree_type_and_institution",
+    "type": "mentor_review",
+    "zh": "胡诣哲"
+  },
+  {
+    "name": "Shiuh-hua Wood Chiang",
+    "mentor": "Behzad Razavi",
+    "source": "ucla-academic-alumni",
+    "type": "named_advisor_degree_review",
+    "status": "needs_degree_confirmation"
+  },
+  {
+    "name": "Sameh Ibrahim",
+    "mentor": "Behzad Razavi",
+    "source": "ucla-academic-alumni",
+    "type": "named_advisor_degree_review",
+    "status": "needs_degree_confirmation"
+  },
+  {
+    "name": "Jri Lee",
+    "mentor": "Behzad Razavi",
+    "source": "ucla-academic-alumni",
+    "type": "named_advisor_degree_review",
+    "status": "needs_degree_confirmation"
+  },
+  {
+    "name": "Tai-Cheng Lee",
+    "mentor": "Behzad Razavi",
+    "source": "ucla-academic-alumni",
+    "type": "named_advisor_degree_review",
+    "status": "needs_degree_confirmation"
+  },
+  {
+    "name": "Bibhudatta Sahoo",
+    "mentor": "Behzad Razavi",
+    "source": "ucla-academic-alumni",
+    "type": "named_advisor_degree_review",
+    "status": "needs_degree_confirmation"
+  },
+  {
+    "name": "Emad Hegazi",
+    "mentor": "Asad A. Abidi",
+    "source": "ucla-academic-alumni",
+    "type": "named_advisor_degree_review",
+    "status": "needs_degree_confirmation"
+  },
+  {
+    "name": "Haruo Kobayashi",
+    "mentor": "Asad A. Abidi",
+    "source": "ucla-academic-alumni",
+    "type": "named_advisor_degree_review",
+    "status": "needs_degree_confirmation"
+  },
+  {
+    "name": "Minjae Lee",
+    "mentor": "Asad A. Abidi",
+    "source": "ucla-academic-alumni",
+    "type": "named_advisor_degree_review",
+    "status": "needs_degree_confirmation"
+  },
+  {
+    "name": "Jihee Lee",
+    "mentor": "Hoi-Jun Yoo",
+    "source": "kaist-ssl",
+    "type": "degree_completion_review",
+    "status": "needs_degree_completion"
+  },
+  {
+    "name": "Changhyeon Kim",
+    "mentor": "Hoi-Jun Yoo",
+    "source": "kaist-ssl",
+    "type": "degree_completion_review",
+    "status": "needs_degree_completion"
+  },
+  {
+    "name": "Kyoung Rog Lee",
+    "mentor": "Hoi-Jun Yoo",
+    "source": "kaist-ssl",
+    "type": "degree_completion_review",
+    "status": "needs_degree_completion"
+  },
+  {
+    "name": "Wei-Han Yu",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2017,
+    "zh": "于维翰"
+  },
+  {
+    "name": "Ka Meng Lei",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2016,
+    "zh": "李家明"
+  },
+  {
+    "name": "Chio-In Ieong",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2016,
+    "zh": "杨超然"
+  },
+  {
+    "name": "Jie Gao",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2015,
+    "zh": "高洁"
+  },
+  {
+    "name": "Yaohua Zhao",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2015,
+    "zh": "赵耀华"
+  },
+  {
+    "name": "Md. Tawfiq Amin",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2015,
+    "zh": ""
+  },
+  {
+    "name": "Zushu Yan",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2014,
+    "zh": "严祖树"
+  },
+  {
+    "name": "Zhicheng Lin",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2014,
+    "zh": "林志成"
+  },
+  {
+    "name": "Fujian Lin",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2014,
+    "zh": "林福坚"
+  },
+  {
+    "name": "Ka Fai Un",
+    "mentor": "University of Macau AMSV",
+    "source": "um-lab-alumni",
+    "type": "multi_pi_lab_alumnus",
+    "status": "needs_formal_degree_advisor",
+    "year": 2014,
+    "zh": "阮家煇"
+  },
+  {
+    "name": "Jihang Gao (高继航)",
+    "mentor": "Linxiao Shen",
+    "source": "pku-gao",
+    "type": "degree_completion_review",
+    "status": "needs_degree_completion"
+  },
+  {
+    "name": "Heyi Li (李和倚)",
+    "mentor": "Ru Huang / Le Ye",
+    "source": "pku-li",
+    "type": "degree_completion_review",
+    "status": "needs_degree_completion"
+  },
+  {
+    "name": "Ji Jin (靳吉)",
+    "mentor": "Lin Cheng",
+    "source": "ustc-jin",
+    "type": "degree_completion_review",
+    "status": "needs_degree_completion"
+  },
+  {
+    "name": "Yongling Zhang (张永领)",
+    "mentor": "Miao Meng",
+    "source": "tongji-zhang",
+    "type": "degree_completion_review",
+    "status": "needs_degree_completion"
+  },
+  {
+    "name": "Won Yong Ha",
+    "mentor": "Edoardo Charbon",
+    "source": "epfl-edoardo.charbon",
+    "type": "degree_completion_review",
+    "status": "inconsistent_current_and_past_listing",
+    "year": 2026
+  },
+  {
+    "name": "Sumit Dash",
+    "mentor": "Robert Bogdan Staszewski",
+    "source": "ucd-staszewski-alumni",
+    "type": "degree_completion_review",
+    "status": "needs_degree_completion"
+  },
+  {
+    "name": "Haikun Jia",
+    "mentor": "C. Patrick Yue",
+    "source": "hkust-icdc",
+    "type": "relation_type_review",
+    "status": "doctoral_listing_conflicts_with_official_postdoctoral_biography",
+    "zh": "贾海昆",
+    "year": 2016,
+    "additionalSources": [
+      "bio-haikun-jia",
+      "tsinghua-icas-213"
+    ]
+  },
+  {
+    "name": "Xiangyu Meng",
+    "mentor": "C. Patrick Yue",
+    "source": "hkust-icdc",
+    "type": "relation_type_review",
+    "status": "doctoral_listing_conflicts_with_official_postdoctoral_biography",
+    "zh": "孟祥雨",
+    "year": 2018,
+    "additionalSources": [
+      "bio-xiangyu-meng",
+      "tsinghua-icas-320"
+    ]
+  }
+]

@@ -1,0 +1,2106 @@
+[
+  {
+    "personId": "p-8b08581eeda153cd",
+    "field": "school",
+    "value": "MIT",
+    "source": "chic-bush",
+    "locator": "D.Eng. MIT 1916; academic genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8b08581eeda153cd",
+    "field": "year",
+    "value": 1916,
+    "source": "chic-bush",
+    "locator": "D.Eng. MIT 1916; academic genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8b08581eeda153cd",
+    "field": "degreeType",
+    "value": "D.Eng.",
+    "source": "chic-bush",
+    "locator": "D.Eng. MIT 1916; academic genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8b08581eeda153cd",
+    "field": "affiliation",
+    "value": "MIT",
+    "source": "chic-bush",
+    "locator": "D.Eng. MIT 1916; academic genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8b08581eeda153cd",
+    "field": "topics",
+    "value": [
+      "Analog computing"
+    ],
+    "source": "chic-bush",
+    "locator": "D.Eng. MIT 1916; academic genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-30d98d8fec875c9b",
+    "field": "school",
+    "value": "MIT",
+    "source": "chic-terman",
+    "locator": "Sc.D. MIT 1924; Stanford career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-30d98d8fec875c9b",
+    "field": "year",
+    "value": 1924,
+    "source": "chic-terman",
+    "locator": "Sc.D. MIT 1924; Stanford career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-30d98d8fec875c9b",
+    "field": "degreeType",
+    "value": "Sc.D.",
+    "source": "chic-terman",
+    "locator": "Sc.D. MIT 1924; Stanford career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-30d98d8fec875c9b",
+    "field": "affiliation",
+    "value": "Stanford University",
+    "source": "chic-terman",
+    "locator": "Sc.D. MIT 1924; Stanford career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-30d98d8fec875c9b",
+    "field": "topics",
+    "value": [
+      "Radio engineering",
+      "Electronics"
+    ],
+    "source": "chic-terman",
+    "locator": "Sc.D. MIT 1924; Stanford career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f69f311f3c505d3c",
+    "field": "school",
+    "value": "Stanford University",
+    "source": "chic-terman",
+    "locator": "Ph.D. Stanford 1942; Stanford and Georgia Tech career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f69f311f3c505d3c",
+    "field": "year",
+    "value": 1942,
+    "source": "chic-terman",
+    "locator": "Ph.D. Stanford 1942; Stanford and Georgia Tech career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f69f311f3c505d3c",
+    "field": "affiliation",
+    "value": "Georgia Institute of Technology",
+    "source": "chic-terman",
+    "locator": "Ph.D. Stanford 1942; Stanford and Georgia Tech career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f69f311f3c505d3c",
+    "field": "topics",
+    "value": [
+      "Electronics"
+    ],
+    "source": "chic-terman",
+    "locator": "Ph.D. Stanford 1942; Stanford and Georgia Tech career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f69f311f3c505d3c",
+    "field": "career",
+    "value": {
+      "start": 1947,
+      "end": 1972,
+      "institution": "Stanford University",
+      "role": "Faculty / dean",
+      "source": "chic-terman"
+    },
+    "source": "chic-terman",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f69f311f3c505d3c",
+    "field": "career",
+    "value": {
+      "start": 1972,
+      "end": null,
+      "institution": "Georgia Institute of Technology",
+      "role": "President (historical)",
+      "source": "chic-terman"
+    },
+    "source": "chic-terman",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-7fe5bd44f96c5305",
+    "field": "school",
+    "value": "Stanford University",
+    "source": "chic-pederson",
+    "locator": "Ph.D. Stanford 1951; biography uses Pederson",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-7fe5bd44f96c5305",
+    "field": "year",
+    "value": 1951,
+    "source": "chic-pederson",
+    "locator": "Ph.D. Stanford 1951; biography uses Pederson",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-7fe5bd44f96c5305",
+    "field": "affiliation",
+    "value": "UC Berkeley",
+    "source": "chic-pederson",
+    "locator": "Ph.D. Stanford 1951; biography uses Pederson",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-7fe5bd44f96c5305",
+    "field": "topics",
+    "value": [
+      "Circuit simulation",
+      "Integrated circuits"
+    ],
+    "source": "chic-pederson",
+    "locator": "Ph.D. Stanford 1951; biography uses Pederson",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-7fe5bd44f96c5305",
+    "field": "career",
+    "value": {
+      "start": 1953,
+      "end": 1955,
+      "institution": "Bell Labs",
+      "role": "Researcher",
+      "source": "chic-pederson"
+    },
+    "source": "chic-pederson",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-7fe5bd44f96c5305",
+    "field": "career",
+    "value": {
+      "start": 1955,
+      "end": 1991,
+      "institution": "UC Berkeley",
+      "role": "Faculty (regular service)",
+      "source": "chic-pederson"
+    },
+    "source": "chic-pederson",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "school",
+    "value": "UC Berkeley",
+    "source": "berkeley-hodges-obit",
+    "locator": "Graduate studies and doctoral advisor Don Pederson; memorial",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "year",
+    "value": 1966,
+    "source": "berkeley-hodges-obit",
+    "locator": "Graduate studies and doctoral advisor Don Pederson; memorial",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "affiliation",
+    "value": "UC Berkeley",
+    "source": "berkeley-hodges-obit",
+    "locator": "Graduate studies and doctoral advisor Don Pederson; memorial",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "topics",
+    "value": [
+      "Mixed-signal IC",
+      "Semiconductor manufacturing"
+    ],
+    "source": "berkeley-hodges-obit",
+    "locator": "Graduate studies and doctoral advisor Don Pederson; memorial",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "profile",
+    "value": "https://people.eecs.berkeley.edu/~hodges/",
+    "source": "berkeley-hodges-profile",
+    "locator": "Official academic biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "career",
+    "value": {
+      "start": 1966,
+      "end": 1970,
+      "institution": "Bell Labs",
+      "role": "Researcher",
+      "source": "berkeley-hodges-profile"
+    },
+    "source": "berkeley-hodges-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "career",
+    "value": {
+      "start": 1970,
+      "end": 1998,
+      "institution": "UC Berkeley",
+      "role": "Faculty (regular service)",
+      "source": "berkeley-hodges-profile"
+    },
+    "source": "berkeley-hodges-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Fellow",
+      "year": null,
+      "source": "berkeley-hodges-profile"
+    },
+    "source": "berkeley-hodges-profile",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b57a166c3fee5868",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Education Medal",
+      "year": 1997,
+      "source": "berkeley-hodges-profile"
+    },
+    "source": "berkeley-hodges-profile",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f02ed3c22509570f",
+    "field": "school",
+    "value": "MIT",
+    "source": "chic-tom-lee",
+    "locator": "Sc.D., MIT, 1990; biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f02ed3c22509570f",
+    "field": "year",
+    "value": 1990,
+    "source": "chic-tom-lee",
+    "locator": "Sc.D., MIT, 1990; biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f02ed3c22509570f",
+    "field": "degreeType",
+    "value": "Sc.D.",
+    "source": "chic-tom-lee",
+    "locator": "Sc.D., MIT, 1990; biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f02ed3c22509570f",
+    "field": "affiliation",
+    "value": "Stanford University",
+    "source": "chic-tom-lee",
+    "locator": "Sc.D., MIT, 1990; biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f02ed3c22509570f",
+    "field": "topics",
+    "value": [
+      "RF IC",
+      "High-speed interfaces"
+    ],
+    "source": "chic-tom-lee",
+    "locator": "Sc.D., MIT, 1990; biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f02ed3c22509570f",
+    "field": "career",
+    "value": {
+      "start": 1990,
+      "end": 1992,
+      "institution": "Analog Devices",
+      "role": "Engineer",
+      "source": "chic-tom-lee"
+    },
+    "source": "chic-tom-lee",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f02ed3c22509570f",
+    "field": "career",
+    "value": {
+      "start": 1992,
+      "end": 1994,
+      "institution": "Rambus",
+      "role": "Engineer",
+      "source": "chic-tom-lee"
+    },
+    "source": "chic-tom-lee",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f02ed3c22509570f",
+    "field": "career",
+    "value": {
+      "start": 1994,
+      "end": null,
+      "institution": "Stanford University",
+      "role": "Faculty (source record)",
+      "source": "chic-tom-lee"
+    },
+    "source": "chic-tom-lee",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b12d8abf222458e0",
+    "field": "school",
+    "value": "UC Berkeley",
+    "source": "chic-dutton",
+    "locator": "Ph.D. UC Berkeley 1970; Stanford professor",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b12d8abf222458e0",
+    "field": "year",
+    "value": 1970,
+    "source": "chic-dutton",
+    "locator": "Ph.D. UC Berkeley 1970; Stanford professor",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b12d8abf222458e0",
+    "field": "affiliation",
+    "value": "Stanford University",
+    "source": "chic-dutton",
+    "locator": "Ph.D. UC Berkeley 1970; Stanford professor",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b12d8abf222458e0",
+    "field": "topics",
+    "value": [
+      "TCAD",
+      "Device modeling"
+    ],
+    "source": "chic-dutton",
+    "locator": "Ph.D. UC Berkeley 1970; Stanford professor",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b12d8abf222458e0",
+    "field": "honor",
+    "value": {
+      "title": "Phil Kaufman Award",
+      "year": 2006,
+      "source": "chic-dutton"
+    },
+    "source": "chic-dutton",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b12d8abf222458e0",
+    "field": "honor",
+    "value": {
+      "title": "IEEE J. J. Ebers Award",
+      "year": 1987,
+      "source": "chic-dutton"
+    },
+    "source": "chic-dutton",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-5f440a7059ed5346",
+    "field": "school",
+    "value": "UC Berkeley",
+    "source": "berkeley-sansen-alumni",
+    "locator": "Ph.D. 1972, advisor Robert G. Meyer; Leuven faculty",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-5f440a7059ed5346",
+    "field": "year",
+    "value": 1972,
+    "source": "berkeley-sansen-alumni",
+    "locator": "Ph.D. 1972, advisor Robert G. Meyer; Leuven faculty",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-5f440a7059ed5346",
+    "field": "affiliation",
+    "value": "KU Leuven",
+    "source": "berkeley-sansen-alumni",
+    "locator": "Ph.D. 1972, advisor Robert G. Meyer; Leuven faculty",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-5f440a7059ed5346",
+    "field": "topics",
+    "value": [
+      "Analog IC",
+      "Mixed-signal IC"
+    ],
+    "source": "berkeley-sansen-alumni",
+    "locator": "Ph.D. 1972, advisor Robert G. Meyer; Leuven faculty",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-5f440a7059ed5346",
+    "field": "aliases",
+    "value": [
+      "Willy Sansen"
+    ],
+    "source": "berkeley-sansen-alumni",
+    "locator": "Ph.D. 1972, advisor Robert G. Meyer; Leuven faculty",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-5f440a7059ed5346",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Fellow",
+      "year": null,
+      "source": "berkeley-sansen-alumni"
+    },
+    "source": "berkeley-sansen-alumni",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-fa21c35e8bdd594a",
+    "field": "affiliation",
+    "value": "UC Berkeley",
+    "source": "berkeley-gray-profile",
+    "locator": "Official biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-fa21c35e8bdd594a",
+    "field": "profile",
+    "value": "https://www2.eecs.berkeley.edu/Faculty/Homepages/gray.html",
+    "source": "berkeley-gray-profile",
+    "locator": "Official biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-fa21c35e8bdd594a",
+    "field": "topics",
+    "value": [
+      "Analog IC",
+      "Mixed-signal IC"
+    ],
+    "source": "berkeley-gray-profile",
+    "locator": "Official biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-fa21c35e8bdd594a",
+    "field": "career",
+    "value": {
+      "start": 1969,
+      "end": 1971,
+      "institution": "Fairchild Semiconductor",
+      "role": "Research engineer",
+      "source": "berkeley-gray-profile"
+    },
+    "source": "berkeley-gray-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-fa21c35e8bdd594a",
+    "field": "career",
+    "value": {
+      "start": 1971,
+      "end": null,
+      "institution": "UC Berkeley",
+      "role": "Faculty (source record)",
+      "source": "berkeley-gray-profile"
+    },
+    "source": "berkeley-gray-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-fa21c35e8bdd594a",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Fellow",
+      "year": null,
+      "source": "chic-hamilton"
+    },
+    "source": "chic-hamilton",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-fa21c35e8bdd594a",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Robert Noyce Medal",
+      "year": 2008,
+      "source": "chic-hamilton"
+    },
+    "source": "chic-hamilton",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-fa21c35e8bdd594a",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Solid-State Circuits Award",
+      "year": 1994,
+      "source": "chic-hamilton"
+    },
+    "source": "chic-hamilton",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "school",
+    "value": "MIT",
+    "source": "berkeley-brodersen-profile",
+    "locator": "Official biography and education",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "year",
+    "value": 1972,
+    "source": "berkeley-brodersen-profile",
+    "locator": "Official biography and education",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "affiliation",
+    "value": "UC Berkeley",
+    "source": "berkeley-brodersen-profile",
+    "locator": "Official biography and education",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "profile",
+    "value": "https://www2.eecs.berkeley.edu/Faculty/Homepages/brodersen.html",
+    "source": "berkeley-brodersen-profile",
+    "locator": "Official biography and education",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "topics",
+    "value": [
+      "RF IC",
+      "Digital IC",
+      "Wireless communications"
+    ],
+    "source": "berkeley-brodersen-profile",
+    "locator": "Official biography and education",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "career",
+    "value": {
+      "start": 1972,
+      "end": 1975,
+      "institution": "Texas Instruments",
+      "role": "Engineer",
+      "source": "berkeley-brodersen-profile"
+    },
+    "source": "berkeley-brodersen-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "career",
+    "value": {
+      "start": 1976,
+      "end": 2006,
+      "institution": "UC Berkeley",
+      "role": "Faculty (regular service)",
+      "source": "berkeley-brodersen-profile"
+    },
+    "source": "berkeley-brodersen-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Edison Medal",
+      "year": 2016,
+      "source": "berkeley-brodersen-memorial"
+    },
+    "source": "berkeley-brodersen-memorial",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9378b4ff01e35008",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Millennium Medal",
+      "year": 2000,
+      "source": "berkeley-brodersen-memorial"
+    },
+    "source": "berkeley-brodersen-memorial",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ebaad0b5030551db",
+    "field": "school",
+    "value": "KU Leuven",
+    "source": "berkeley-rabaey-bio",
+    "locator": "Dated biography; institution not asserted as current",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ebaad0b5030551db",
+    "field": "year",
+    "value": 1983,
+    "source": "berkeley-rabaey-bio",
+    "locator": "Dated biography; institution not asserted as current",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ebaad0b5030551db",
+    "field": "affiliation",
+    "value": "UC Berkeley",
+    "source": "berkeley-rabaey-bio",
+    "locator": "Dated biography; institution not asserted as current",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ebaad0b5030551db",
+    "field": "topics",
+    "value": [
+      "Digital IC",
+      "Low-power IC",
+      "Wireless systems"
+    ],
+    "source": "berkeley-rabaey-bio",
+    "locator": "Dated biography; institution not asserted as current",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ebaad0b5030551db",
+    "field": "career",
+    "value": {
+      "start": 1983,
+      "end": 1985,
+      "institution": "UC Berkeley",
+      "role": "Visiting research engineer",
+      "source": "berkeley-rabaey-bio"
+    },
+    "source": "berkeley-rabaey-bio",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ebaad0b5030551db",
+    "field": "career",
+    "value": {
+      "start": 1985,
+      "end": 1987,
+      "institution": "imec",
+      "role": "Research manager",
+      "source": "berkeley-rabaey-bio"
+    },
+    "source": "berkeley-rabaey-bio",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ebaad0b5030551db",
+    "field": "career",
+    "value": {
+      "start": 1987,
+      "end": null,
+      "institution": "UC Berkeley",
+      "role": "Faculty (historical source record)",
+      "source": "berkeley-rabaey-bio"
+    },
+    "source": "berkeley-rabaey-bio",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-860629cd46e455a0",
+    "field": "affiliation",
+    "value": "University of Hawaiʻi at Mānoa",
+    "source": "hawaii-murmann",
+    "locator": "Joined UH in 2023; Stanford 2004–2023",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-860629cd46e455a0",
+    "field": "profile",
+    "value": "https://www.ece.hawaii.edu/faculty/profile?usr=121",
+    "source": "hawaii-murmann",
+    "locator": "Joined UH in 2023; Stanford 2004–2023",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-860629cd46e455a0",
+    "field": "career",
+    "value": {
+      "start": 2004,
+      "end": 2023,
+      "institution": "Stanford University",
+      "role": "Faculty",
+      "source": "hawaii-murmann"
+    },
+    "source": "hawaii-murmann",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-860629cd46e455a0",
+    "field": "career",
+    "value": {
+      "start": 2023,
+      "end": null,
+      "institution": "University of Hawaiʻi at Mānoa",
+      "role": "Professor (source record)",
+      "source": "hawaii-murmann"
+    },
+    "source": "hawaii-murmann",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-860629cd46e455a0",
+    "field": "topics",
+    "value": [
+      "Mixed-signal IC",
+      "ADC",
+      "High-speed interfaces",
+      "Embedded machine learning"
+    ],
+    "source": "stanford-murmann",
+    "locator": "Research areas only; earlier Stanford affiliation not used",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-860629cd46e455a0",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Fellow",
+      "year": null,
+      "source": "stanford-murmann"
+    },
+    "source": "stanford-murmann",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-860629cd46e455a0",
+    "field": "honor",
+    "value": {
+      "title": "SIA-SRC University Researcher Award",
+      "year": 2021,
+      "source": "stanford-murmann"
+    },
+    "source": "stanford-murmann",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-860629cd46e455a0",
+    "field": "career",
+    "value": {
+      "start": 1994,
+      "end": 1997,
+      "institution": "Neutron Microelectronics",
+      "role": "ASIC design",
+      "source": "stanford-murmann"
+    },
+    "source": "stanford-murmann",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-454f5c97c4da56ea",
+    "field": "profile",
+    "value": "https://web.ee.tsinghua.edu.cn/sunnan/zh_CN/index.htm",
+    "source": "tsinghua-sun-cv",
+    "locator": "Official education and employment sections",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-454f5c97c4da56ea",
+    "field": "career",
+    "value": {
+      "start": 2011,
+      "end": 2020,
+      "institution": "UT Austin",
+      "role": "Faculty",
+      "source": "tsinghua-sun-cv"
+    },
+    "source": "tsinghua-sun-cv",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-454f5c97c4da56ea",
+    "field": "career",
+    "value": {
+      "start": 2020,
+      "end": null,
+      "institution": "Tsinghua University",
+      "role": "Professor (source record)",
+      "source": "tsinghua-sun-cv"
+    },
+    "source": "tsinghua-sun-cv",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-454f5c97c4da56ea",
+    "field": "topics",
+    "value": [
+      "Analog IC",
+      "Mixed-signal IC",
+      "ADC",
+      "Sensor interfaces",
+      "Analog automation",
+      "Compute-in-memory"
+    ],
+    "source": "tsinghua-sun-research",
+    "locator": "Research interests",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-454f5c97c4da56ea",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Fellow",
+      "year": 2025,
+      "source": "tsinghua-sun-fellow"
+    },
+    "source": "tsinghua-sun-fellow",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-454f5c97c4da56ea",
+    "field": "honor",
+    "value": {
+      "title": "IEEE SSCS New Frontier Award",
+      "year": 2020,
+      "source": "tsinghua-sun-fellow"
+    },
+    "source": "tsinghua-sun-fellow",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-454f5c97c4da56ea",
+    "field": "honor",
+    "value": {
+      "title": "NSF CAREER Award",
+      "year": 2013,
+      "source": "tsinghua-sun-fellow"
+    },
+    "source": "tsinghua-sun-fellow",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "affiliation",
+    "value": "Stanford University",
+    "source": "stanford-horowitz-bio",
+    "locator": "Official biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "profile",
+    "value": "https://www.cs.stanford.edu/people/mark-horowitz",
+    "source": "stanford-horowitz-bio",
+    "locator": "Official biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "topics",
+    "value": [
+      "Digital IC",
+      "High-speed interfaces",
+      "Computer architecture",
+      "Agile hardware"
+    ],
+    "source": "stanford-horowitz-bio",
+    "locator": "Official biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "career",
+    "value": {
+      "start": 1984,
+      "end": null,
+      "institution": "Stanford University",
+      "role": "Faculty (source record)",
+      "source": "stanford-horowitz-bio"
+    },
+    "source": "stanford-horowitz-bio",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "career",
+    "value": {
+      "start": 1990,
+      "end": 1991,
+      "institution": "Rambus",
+      "role": "Co-founder / leave from Stanford",
+      "source": "stanford-horowitz-bio"
+    },
+    "source": "stanford-horowitz-bio",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Fellow",
+      "year": null,
+      "source": "ieee-horowitz"
+    },
+    "source": "ieee-horowitz",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "honor",
+    "value": {
+      "title": "ACM Fellow",
+      "year": null,
+      "source": "ieee-horowitz"
+    },
+    "source": "ieee-horowitz",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "honor",
+    "value": {
+      "title": "Eckert–Mauchly Award",
+      "year": 2022,
+      "source": "ieee-horowitz"
+    },
+    "source": "ieee-horowitz",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-83520acafe89574a",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Donald O. Pederson Award",
+      "year": 2006,
+      "source": "ieee-horowitz"
+    },
+    "source": "ieee-horowitz",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-28267e6f1d325c3d",
+    "field": "topics",
+    "value": [
+      "Low-power IC",
+      "Digital IC",
+      "Energy harvesting",
+      "Biomedical IC"
+    ],
+    "source": "mit-chandra-awards",
+    "locator": "Research and academic career",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-28267e6f1d325c3d",
+    "field": "career",
+    "value": {
+      "start": 1994,
+      "end": null,
+      "institution": "MIT",
+      "role": "Faculty (source record)",
+      "source": "mit-chandra-awards"
+    },
+    "source": "mit-chandra-awards",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-28267e6f1d325c3d",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Fellow",
+      "year": null,
+      "source": "mit-chandra-awards"
+    },
+    "source": "mit-chandra-awards",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-28267e6f1d325c3d",
+    "field": "honor",
+    "value": {
+      "title": "ACM Fellow",
+      "year": null,
+      "source": "mit-chandra-awards"
+    },
+    "source": "mit-chandra-awards",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-28267e6f1d325c3d",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Donald O. Pederson Award",
+      "year": 2013,
+      "source": "mit-chandra-awards"
+    },
+    "source": "mit-chandra-awards",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-28267e6f1d325c3d",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Mildred Dresselhaus Medal",
+      "year": 2022,
+      "source": "mit-chandra-awards"
+    },
+    "source": "mit-chandra-awards",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-e5821904d1c657ce",
+    "field": "affiliation",
+    "value": "MIT",
+    "source": "mit-sze-bio",
+    "locator": "Biography and technical areas",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-e5821904d1c657ce",
+    "field": "profile",
+    "value": "https://www.rle.mit.edu/people/vivienne-sze/",
+    "source": "mit-sze-bio",
+    "locator": "Biography and technical areas",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-e5821904d1c657ce",
+    "field": "topics",
+    "value": [
+      "AI accelerators",
+      "Digital IC",
+      "Video coding"
+    ],
+    "source": "mit-sze-bio",
+    "locator": "Biography and technical areas",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-e5821904d1c657ce",
+    "field": "career",
+    "value": {
+      "start": 2010,
+      "end": 2013,
+      "institution": "Texas Instruments",
+      "role": "Member of technical staff",
+      "source": "mit-sze-bio"
+    },
+    "source": "mit-sze-bio",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-c142556dfd8158dd",
+    "field": "affiliation",
+    "value": "Princeton University",
+    "source": "princeton-verma",
+    "locator": "Official biography and research",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-c142556dfd8158dd",
+    "field": "profile",
+    "value": "https://ece.princeton.edu/people/naveen-verma",
+    "source": "princeton-verma",
+    "locator": "Official biography and research",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-c142556dfd8158dd",
+    "field": "topics",
+    "value": [
+      "Compute-in-memory",
+      "Low-power IC",
+      "Biomedical IC",
+      "Mixed-signal IC"
+    ],
+    "source": "princeton-verma",
+    "locator": "Official biography and research",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-c142556dfd8158dd",
+    "field": "honor",
+    "value": {
+      "title": "NSF CAREER Award",
+      "year": 2013,
+      "source": "princeton-verma"
+    },
+    "source": "princeton-verma",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-af36914314d350a6",
+    "field": "year",
+    "value": 2006,
+    "source": "uva-calhoun",
+    "locator": "Faculty education lists MIT Ph.D. 2006; joined UVA 2006",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-af36914314d350a6",
+    "field": "affiliation",
+    "value": "University of Virginia",
+    "source": "uva-calhoun",
+    "locator": "Faculty education lists MIT Ph.D. 2006; joined UVA 2006",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-af36914314d350a6",
+    "field": "profile",
+    "value": "https://engineering.virginia.edu/faculty/benton-h-calhoun",
+    "source": "uva-calhoun",
+    "locator": "Faculty education lists MIT Ph.D. 2006; joined UVA 2006",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-af36914314d350a6",
+    "field": "topics",
+    "value": [
+      "Low-power IC",
+      "Digital IC",
+      "Embedded systems"
+    ],
+    "source": "uva-calhoun",
+    "locator": "Faculty education lists MIT Ph.D. 2006; joined UVA 2006",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-af36914314d350a6",
+    "field": "career",
+    "value": {
+      "start": 2006,
+      "end": null,
+      "institution": "University of Virginia",
+      "role": "Faculty (source record)",
+      "source": "uva-calhoun"
+    },
+    "source": "uva-calhoun",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-54af2abf2210557a",
+    "field": "affiliation",
+    "value": "Caltech",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Faculty header; academic genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-54af2abf2210557a",
+    "field": "topics",
+    "value": [
+      "RF IC",
+      "High-speed interfaces"
+    ],
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Faculty header; academic genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ad20cc270e38537b",
+    "field": "affiliation",
+    "value": "Stanford University",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Faculty affiliation and research interests",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-ad20cc270e38537b",
+    "field": "topics",
+    "value": [
+      "RF IC",
+      "Millimeter-wave IC"
+    ],
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Faculty affiliation and research interests",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-6925b516d2635373",
+    "field": "affiliation",
+    "value": "GuRu Inc.",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-6925b516d2635373",
+    "field": "topics",
+    "value": [
+      "RF IC",
+      "Silicon photonics"
+    ],
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-bd30e776861055e5",
+    "field": "affiliation",
+    "value": "Google",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation and research interests in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-bd30e776861055e5",
+    "field": "topics",
+    "value": [
+      "Silicon photonics",
+      "High-speed interfaces"
+    ],
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation and research interests in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-b06aa00454ee5d7b",
+    "field": "affiliation",
+    "value": "SpaceX",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-eac673b3f27b5804",
+    "field": "affiliation",
+    "value": "GuRu Inc.",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-eac673b3f27b5804",
+    "field": "topics",
+    "value": [
+      "RF IC",
+      "Millimeter-wave IC"
+    ],
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-6ddb29f5255353a2",
+    "field": "affiliation",
+    "value": "Abtum Inc.",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation and silicon photonics work in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-6ddb29f5255353a2",
+    "field": "topics",
+    "value": [
+      "Silicon photonics",
+      "Analog IC"
+    ],
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Industry affiliation and silicon photonics work in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-be3a6a9792ec523b",
+    "field": "school",
+    "value": "Caltech",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Explicit Caltech Ph.D. entry and institution in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-be3a6a9792ec523b",
+    "field": "year",
+    "value": 2004,
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Explicit Caltech Ph.D. entry and institution in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-be3a6a9792ec523b",
+    "field": "affiliation",
+    "value": "Axiro Semiconductor",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Explicit Caltech Ph.D. entry and institution in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-e75d0b30137b5c48",
+    "field": "school",
+    "value": "Caltech",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Explicit Caltech Ph.D. entry and institution in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-e75d0b30137b5c48",
+    "field": "year",
+    "value": 2003,
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Explicit Caltech Ph.D. entry and institution in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-e75d0b30137b5c48",
+    "field": "affiliation",
+    "value": "USC",
+    "source": "chic-hajimiri-genealogy",
+    "locator": "Explicit Caltech Ph.D. entry and institution in genealogy",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-54af2abf2210557a",
+    "field": "honor",
+    "value": {
+      "title": "IEEE Fellow",
+      "year": null,
+      "source": "caltech-hajimiri-fellow"
+    },
+    "source": "caltech-hajimiri-fellow",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-202dc227f07c50e6",
+    "field": "topics",
+    "value": [
+      "Low-power IC",
+      "Analog IC",
+      "RF IC",
+      "Device modeling"
+    ],
+    "source": "epfl-enz-career",
+    "locator": "Emeritus status and research interests",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-202dc227f07c50e6",
+    "field": "career",
+    "value": {
+      "start": 1992,
+      "end": 1997,
+      "institution": "EPFL",
+      "role": "Assistant professor",
+      "source": "epfl-enz-career"
+    },
+    "source": "epfl-enz-career",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-202dc227f07c50e6",
+    "field": "career",
+    "value": {
+      "start": 1997,
+      "end": 1998,
+      "institution": "Rockwell Semiconductor Systems",
+      "role": "Principal engineer",
+      "source": "epfl-enz-career"
+    },
+    "source": "epfl-enz-career",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-202dc227f07c50e6",
+    "field": "career",
+    "value": {
+      "start": 1998,
+      "end": 1999,
+      "institution": "Conexant Systems",
+      "role": "Principal engineer",
+      "source": "epfl-enz-career"
+    },
+    "source": "epfl-enz-career",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-202dc227f07c50e6",
+    "field": "career",
+    "value": {
+      "start": 2000,
+      "end": 2012,
+      "institution": "CSEM",
+      "role": "VP, integrated and wireless systems (source timeline)",
+      "source": "epfl-enz-career"
+    },
+    "source": "epfl-enz-career",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-202dc227f07c50e6",
+    "field": "career",
+    "value": {
+      "start": 2012,
+      "end": 2023,
+      "institution": "EPFL",
+      "role": "Full professor",
+      "source": "epfl-enz-career"
+    },
+    "source": "epfl-enz-career",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8bcf30483e505cee",
+    "field": "profile",
+    "value": "https://www.ai.pku.edu.cn/info/1166/1934.htm",
+    "source": "pku-tang-profile",
+    "locator": "Official research interests and education/employment",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8bcf30483e505cee",
+    "field": "topics",
+    "value": [
+      "Analog IC",
+      "Mixed-signal IC",
+      "ADC",
+      "AI accelerators"
+    ],
+    "source": "pku-tang-profile",
+    "locator": "Official research interests and education/employment",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8bcf30483e505cee",
+    "field": "career",
+    "value": {
+      "start": 2015,
+      "end": 2017,
+      "institution": "Silicon Labs",
+      "role": "Analog IC design engineer",
+      "source": "pku-tang-profile"
+    },
+    "source": "pku-tang-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8bcf30483e505cee",
+    "field": "career",
+    "value": {
+      "start": 2019,
+      "end": 2021,
+      "institution": "UT Austin",
+      "role": "Postdoctoral researcher",
+      "source": "pku-tang-profile"
+    },
+    "source": "pku-tang-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8bcf30483e505cee",
+    "field": "career",
+    "value": {
+      "start": 2021,
+      "end": null,
+      "institution": "Peking University",
+      "role": "Faculty (source record)",
+      "source": "pku-tang-profile"
+    },
+    "source": "pku-tang-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8bcf30483e505cee",
+    "field": "honor",
+    "value": {
+      "title": "IEEE SSCS Rising Stars Award",
+      "year": 2020,
+      "source": "pku-tang-profile"
+    },
+    "source": "pku-tang-profile",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8e1876ab19a65902",
+    "field": "topics",
+    "value": [
+      "ADC",
+      "Sensor interfaces",
+      "Analog IC",
+      "Mixed-signal IC"
+    ],
+    "source": "pku-shen-profile",
+    "locator": "Official research and work history",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8e1876ab19a65902",
+    "field": "career",
+    "value": {
+      "start": 2019,
+      "end": 2020,
+      "institution": "Silicon Labs",
+      "role": "Analog IC design engineer",
+      "source": "pku-shen-profile"
+    },
+    "source": "pku-shen-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8e1876ab19a65902",
+    "field": "career",
+    "value": {
+      "start": 2020,
+      "end": null,
+      "institution": "Peking University",
+      "role": "Faculty (source record)",
+      "source": "pku-shen-profile"
+    },
+    "source": "pku-shen-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-8e1876ab19a65902",
+    "field": "honor",
+    "value": {
+      "title": "IEEE SSCS Predoctoral Achievement Award",
+      "year": null,
+      "source": "pku-shen-honors"
+    },
+    "source": "pku-shen-honors",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-a629dbcac379570a",
+    "field": "topics",
+    "value": [
+      "Analog IC",
+      "Mixed-signal IC",
+      "RF IC",
+      "ADC",
+      "Sensor interfaces",
+      "Analog automation"
+    ],
+    "source": "gatech-li-profile",
+    "locator": "Official bio: Ph.D. 2018, joined Georgia Tech 2019, research interests",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-a629dbcac379570a",
+    "field": "career",
+    "value": {
+      "start": 2018,
+      "end": 2019,
+      "institution": "UT Austin",
+      "role": "Postdoctoral fellow",
+      "source": "gatech-li-profile"
+    },
+    "source": "gatech-li-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-a629dbcac379570a",
+    "field": "career",
+    "value": {
+      "start": 2019,
+      "end": null,
+      "institution": "Georgia Tech",
+      "role": "Faculty (source record)",
+      "source": "gatech-li-profile"
+    },
+    "source": "gatech-li-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-a629dbcac379570a",
+    "field": "honor",
+    "value": {
+      "title": "NSF CAREER Award",
+      "year": 2023,
+      "source": "gatech-li-profile"
+    },
+    "source": "gatech-li-profile",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-a629dbcac379570a",
+    "field": "honor",
+    "value": {
+      "title": "NIH Trailblazer Award",
+      "year": 2023,
+      "source": "gatech-li-profile"
+    },
+    "source": "gatech-li-profile",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-a629dbcac379570a",
+    "field": "honor",
+    "value": {
+      "title": "IEEE SSCS Predoctoral Achievement Award",
+      "year": 2018,
+      "source": "gatech-li-profile"
+    },
+    "source": "gatech-li-profile",
+    "locator": "Honors / awards / biography",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f837b48ba15659e1",
+    "field": "school",
+    "value": "UT Austin",
+    "source": "asu-sanyal-profile",
+    "locator": "Official ASU faculty biography lists UT Austin Ph.D. 2015 and prior SUNY Buffalo appointment",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f837b48ba15659e1",
+    "field": "year",
+    "value": 2015,
+    "source": "asu-sanyal-profile",
+    "locator": "Official ASU faculty biography lists UT Austin Ph.D. 2015 and prior SUNY Buffalo appointment",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f837b48ba15659e1",
+    "field": "affiliation",
+    "value": "Arizona State University",
+    "source": "asu-sanyal-profile",
+    "locator": "Official ASU faculty biography lists UT Austin Ph.D. 2015 and prior SUNY Buffalo appointment",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f837b48ba15659e1",
+    "field": "profile",
+    "value": "https://search.asu.edu/profile/4000969",
+    "source": "asu-sanyal-profile",
+    "locator": "Official ASU faculty biography lists UT Austin Ph.D. 2015 and prior SUNY Buffalo appointment",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f837b48ba15659e1",
+    "field": "topics",
+    "value": [
+      "Analog IC",
+      "Mixed-signal IC",
+      "Embedded machine learning"
+    ],
+    "source": "asu-sanyal-profile",
+    "locator": "Official ASU faculty biography lists UT Austin Ph.D. 2015 and prior SUNY Buffalo appointment",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f837b48ba15659e1",
+    "field": "career",
+    "value": {
+      "start": 2015,
+      "end": 2016,
+      "institution": "Silicon Labs",
+      "role": "Analog design engineer",
+      "source": "asu-sanyal-profile"
+    },
+    "source": "asu-sanyal-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f837b48ba15659e1",
+    "field": "career",
+    "value": {
+      "start": null,
+      "end": null,
+      "institution": "SUNY Buffalo",
+      "role": "Assistant professor (prior appointment)",
+      "source": "asu-sanyal-profile"
+    },
+    "source": "asu-sanyal-profile",
+    "locator": "Biography / education or professional experience",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-f837b48ba15659e1",
+    "field": "topics",
+    "value": [
+      "Analog IC",
+      "Mixed-signal IC",
+      "RF IC",
+      "Embedded machine learning",
+      "Sensor interfaces"
+    ],
+    "source": "asu-sanyal-lab",
+    "locator": "Lab biography lists RF design and machine-learning sensors",
+    "checkedOn": "2026-11-26"
+  },
+  {
+    "personId": "p-9c1f7608fd50f6a16b2e3aca",
+    "field": "school",
+    "value": "Tohoku University",
+    "source": "scit-matsuzawa-2023",
+    "locator": "Speaker biography, October 2023",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-9c1f7608fd50f6a16b2e3aca",
+    "field": "year",
+    "value": 1997,
+    "source": "scit-matsuzawa-2023",
+    "locator": "Speaker biography, October 2023",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-9c1f7608fd50f6a16b2e3aca",
+    "field": "affiliation",
+    "value": "Tokyo Institute of Technology (emeritus; source 2023)",
+    "source": "scit-matsuzawa-2023",
+    "locator": "Speaker biography, October 2023",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-9c1f7608fd50f6a16b2e3aca",
+    "field": "topics",
+    "value": [
+      "ADC",
+      "Mixed-signal IC",
+      "Millimeter-wave IC"
+    ],
+    "source": "scit-matsuzawa-2023",
+    "locator": "Speaker biography, October 2023",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-9c1f7608fd50f6a16b2e3aca",
+    "field": "career",
+    "value": [
+      {
+        "start": 1978,
+        "end": 2003,
+        "institution": "Panasonic (Matsushita)",
+        "role": "IC research and development",
+        "source": "scit-matsuzawa-2023"
+      },
+      {
+        "start": 2003,
+        "end": 2018,
+        "institution": "Tokyo Institute of Technology",
+        "role": "Professor",
+        "source": "scit-matsuzawa-2023"
+      },
+      {
+        "start": 2018,
+        "end": null,
+        "institution": "Tokyo Institute of Technology",
+        "role": "Professor emeritus (source 2023)",
+        "source": "scit-matsuzawa-2023"
+      }
+    ],
+    "source": "scit-matsuzawa-2023",
+    "locator": "Speaker biography, October 2023",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-9c1f7608fd50f6a16b2e3aca",
+    "field": "honors",
+    "value": [
+      {
+        "title": "IEEE Fellow",
+        "year": 2002,
+        "source": "scit-matsuzawa-2023"
+      },
+      {
+        "title": "IEEE Donald O. Pederson Award in Solid-State Circuits",
+        "year": 2022,
+        "source": "scit-matsuzawa-2023"
+      }
+    ],
+    "source": "scit-matsuzawa-2023",
+    "locator": "Speaker biography, October 2023",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-b0bee5f953715bb2",
+    "field": "school",
+    "value": "Kyoto University",
+    "source": "scit-okada-2026",
+    "locator": "Education, work experience and short biography",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-b0bee5f953715bb2",
+    "field": "year",
+    "value": 2003,
+    "source": "scit-okada-2026",
+    "locator": "Education, work experience and short biography",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-b0bee5f953715bb2",
+    "field": "affiliation",
+    "value": "Institute of Science Tokyo",
+    "source": "scit-okada-2026",
+    "locator": "Education, work experience and short biography",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-b0bee5f953715bb2",
+    "field": "topics",
+    "value": [
+      "Millimeter-wave IC",
+      "RF IC",
+      "Mixed-signal IC"
+    ],
+    "source": "scit-okada-2026",
+    "locator": "Education, work experience and short biography",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-b0bee5f953715bb2",
+    "field": "career",
+    "value": [
+      {
+        "start": 2003,
+        "end": 2024,
+        "institution": "Tokyo Institute of Technology",
+        "role": "Faculty; professor from 2019",
+        "source": "scit-okada-2026"
+      },
+      {
+        "start": 2024,
+        "end": null,
+        "institution": "Institute of Science Tokyo",
+        "role": "Professor (source snapshot)",
+        "source": "scit-okada-2026"
+      }
+    ],
+    "source": "scit-okada-2026",
+    "locator": "Education, work experience and short biography",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-b0bee5f953715bb2",
+    "field": "honors",
+    "value": [
+      {
+        "title": "IEEE Fellow",
+        "year": null,
+        "source": "scit-okada-2026"
+      }
+    ],
+    "source": "scit-okada-2026",
+    "locator": "Education, work experience and short biography",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-87becab8281d88cef83e7646",
+    "field": "school",
+    "value": "Tokyo Institute of Technology",
+    "source": "t2r2-ctt100736356",
+    "locator": "Repository metadata: degree grant, report #10564",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-87becab8281d88cef83e7646",
+    "field": "year",
+    "value": 2017,
+    "source": "t2r2-ctt100736356",
+    "locator": "Repository metadata: degree grant, report #10564",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-c1d23f7f7949ea4ad89b0b1e",
+    "field": "school",
+    "value": "Tokyo Institute of Technology",
+    "source": "t2r2-ctt100736705",
+    "locator": "Repository metadata: degree grant, report #10565",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-c1d23f7f7949ea4ad89b0b1e",
+    "field": "year",
+    "value": 2017,
+    "source": "t2r2-ctt100736705",
+    "locator": "Repository metadata: degree grant, report #10565",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-22d08b0b73e058884f4503bd",
+    "field": "affiliation",
+    "value": "University College Dublin",
+    "source": "ucd-siriburanon",
+    "locator": "University biography; doctoral degree and career",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-22d08b0b73e058884f4503bd",
+    "field": "topics",
+    "value": [
+      "RF IC",
+      "Wireless communications"
+    ],
+    "source": "ucd-siriburanon",
+    "locator": "University biography; doctoral degree and career",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-22d08b0b73e058884f4503bd",
+    "field": "career",
+    "value": [
+      {
+        "start": 2016,
+        "end": 2018,
+        "institution": "University College Dublin",
+        "role": "Postdoctoral researcher",
+        "source": "ucd-siriburanon"
+      },
+      {
+        "start": 2019,
+        "end": null,
+        "institution": "University College Dublin",
+        "role": "Assistant professor (source snapshot)",
+        "source": "ucd-siriburanon"
+      }
+    ],
+    "source": "ucd-siriburanon",
+    "locator": "University biography; doctoral degree and career",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-22d08b0b73e058884f4503bd",
+    "field": "school",
+    "value": "Tokyo Institute of Technology",
+    "source": "t2r2-ctt100701491",
+    "locator": "Repository metadata: degree grant, report #10248",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-22d08b0b73e058884f4503bd",
+    "field": "year",
+    "value": 2016,
+    "source": "t2r2-ctt100701491",
+    "locator": "Repository metadata: degree grant, report #10248",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-9c291b8e0d23edbd4417a773",
+    "field": "school",
+    "value": "Tokyo Institute of Technology",
+    "source": "t2r2-ctt100712342",
+    "locator": "Repository metadata: degree grant, report #10357",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-9c291b8e0d23edbd4417a773",
+    "field": "year",
+    "value": 2016,
+    "source": "t2r2-ctt100712342",
+    "locator": "Repository metadata: degree grant, report #10357",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-32ba25e17588e88b39b4439b",
+    "field": "school",
+    "value": "Tokyo Institute of Technology",
+    "source": "t2r2-ctt100844091",
+    "locator": "Repository metadata: degree grant, report #12005",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "personId": "p-32ba25e17588e88b39b4439b",
+    "field": "year",
+    "value": 2021,
+    "source": "t2r2-ctt100844091",
+    "locator": "Repository metadata: degree grant, report #12005",
+    "checkedOn": "2026-11-29"
+  }
+]
